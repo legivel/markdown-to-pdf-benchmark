@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.605 s   ±   0.011 s      1.579 s   …   1.621 s
+  Memory       295.1 MiB ±     2.3 MiB    287.9 MiB …   297.0 MiB
+ 

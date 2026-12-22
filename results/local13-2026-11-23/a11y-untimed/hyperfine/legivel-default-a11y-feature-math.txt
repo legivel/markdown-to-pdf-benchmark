@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-a11y-feature-math (1 run)
+               Value
+  Wall Time     19.1 ms
+  Memory         2.8 MiB
+ 

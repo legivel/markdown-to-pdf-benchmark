@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-cjk (1 run)
+               Value
+  Wall Time    1.615 s
+  Memory       455.6 MiB
+ 

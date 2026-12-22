@@ -1,0 +1,13 @@
+i,worker,start,end,latency_s,rc,client_cpu_s,stderr_tail
+0,0,786397.120166166,786398.853611291,1.7334451250499114,0,1.714388,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+1,0,786398.853710666,786400.585749541,1.732038874994032,0,1.712602,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+2,0,786400.585837666,786402.323656541,1.7378188750008121,0,1.714567,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+3,0,786402.323749083,786404.062069125,1.7383200420299545,0,1.714574,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+4,0,786404.062151958,786405.804345833,1.7421938750194386,0,1.71933,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+5,0,786405.804508458,786407.532255583,1.727747124969028,0,1.7079419999999998,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+6,0,786407.53233425,786409.271772791,1.739438541000709,0,1.716997,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+7,0,786409.27186475,786411.007603041,1.7357382910558954,0,1.712829,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+8,0,786411.007683291,786412.742359916,1.734676624997519,0,1.716,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+9,0,786412.742453708,786414.481208583,1.7387548750266433,0,1.715421,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+10,0,786414.481284541,786416.219867458,1.7385829170234501,0,1.7152569999999998,"WARNING: Ignored `user-select: none` at 48:32, unknown property."
+11,0,786416.219958416,786417.962563625,1.74260520900134,0,1.719397,"WARNING: Ignored `user-select: none` at 48:32, unknown property."

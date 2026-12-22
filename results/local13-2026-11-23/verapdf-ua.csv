@@ -1,0 +1,250 @@
+tool,config,doc,claims,flavour,compliant,failed_rules,failed_checks,rules
+chrome-print,best-effort,a11y-common,,ua1,false,6,173,7.1-8 7.2-20 7.2-43 7.18.5-2 7.1-5 7.18.1-2
+chrome-print,best-effort,a11y-common,,ua2,false,12,295,8.11.1-2 Table 5. Document-content-1 Table 5. Table-content-1 Table 5. LI-Form-1 8.2.5.25-2 Table 5. LI-Link-1 8.2.5.2-2 8.8-1 Table 5. LI-P-1 8.2.5.26-4 8.2.4-1 6.1-1
+chrome-print,best-effort,a11y-feature-arabic,,ua1,false,2,501,7.1-8 7.21.7-2
+chrome-print,best-effort,a11y-feature-arabic,,ua2,false,6,506,8.11.1-2 6.1-1 Table 5. Table-content-1 8.4.5.8-2 8.8-1 8.2.5.2-2
+chrome-print,best-effort,a11y-feature-callouts,,ua1,false,2,11,7.1-8 7.1-3
+chrome-print,best-effort,a11y-feature-callouts,,ua2,false,6,15,8.2.2-1 8.2.5.2-2 8.11.1-2 8.8-1 Table 5. Document-content-1 6.1-1
+chrome-print,best-effort,a11y-feature-cjk,,ua1,false,1,1,7.1-8
+chrome-print,best-effort,a11y-feature-cjk,,ua2,false,4,7,6.1-1 8.2.5.2-2 8.8-1 8.11.1-2
+chrome-print,best-effort,a11y-feature-devanagari,,ua1,false,2,78,7.1-8 7.21.7-2
+chrome-print,best-effort,a11y-feature-devanagari,,ua2,false,5,82,8.11.1-2 8.8-1 8.2.5.2-2 8.4.5.8-2 6.1-1
+chrome-print,best-effort,a11y-feature-header-footer,,ua1,false,2,73,7.1-8 7.1-3
+chrome-print,best-effort,a11y-feature-header-footer,,ua2,false,5,78,8.11.1-2 8.2.5.2-2 6.1-1 8.8-1 8.2.2-1
+chrome-print,best-effort,a11y-feature-longtable,,ua1,false,1,1,7.1-8
+chrome-print,best-effort,a11y-feature-longtable,,ua2,false,5,5,Table 5. Table-content-1 8.8-1 8.11.1-2 8.2.5.2-2 6.1-1
+chrome-print,best-effort,a11y-feature-math,,ua1,false,2,369,7.1-8 7.1-3
+chrome-print,best-effort,a11y-feature-math,,ua2,false,5,380,8.8-1 8.2.5.2-2 8.11.1-2 8.2.2-1 6.1-1
+chrome-print,best-effort,a11y-feature-mermaid,,ua1,false,2,494,7.1-3 7.1-8
+chrome-print,best-effort,a11y-feature-mermaid,,ua2,false,6,506,8.11.1-2 8.2.5.2-2 8.2.2-1 6.1-1 8.8-1 Table 5. Document-content-1
+chrome-print,best-effort,a11y-feature-toc,,ua1,false,3,11,7.1-3 7.1-5 7.1-8
+chrome-print,best-effort,a11y-feature-toc,,ua2,false,9,40,8.11.1-2 8.2.5.25-2 Table 5. Document-content-1 8.2.5.2-2 8.8-1 Table 5. Table-content-1 6.1-1 8.2.2-1 8.2.4-1
+chrome-print,best-effort,a11y-full,,ua1,false,8,1626,7.2-43 7.18.1-2 7.2-20 7.1-8 7.1-5 7.21.7-2 7.18.5-2 7.1-3
+chrome-print,best-effort,a11y-full,,ua2,false,14,1765,8.11.1-2 8.4.5.8-2 8.2.5.25-2 Table 5. LI-Link-1 Table 5. LI-Form-1 8.2.5.2-2 6.1-1 8.8-1 8.2.2-1 Table 5. Table-content-1 Table 5. Document-content-1 Table 5. LI-P-1 8.2.4-1 8.2.5.26-4
+chrome-print,best-effort,a11y-full-part1,,ua1,false,7,344,7.2-43 7.1-3 7.18.1-2 7.1-5 7.2-20 7.18.5-2 7.1-8
+chrome-print,best-effort,a11y-full-part1,,ua2,false,12,395,Table 5. LI-P-1 6.1-1 Table 5. Table-content-1 8.2.4-1 8.2.5.25-2 8.2.2-1 Table 5. Document-content-1 8.2.5.2-2 8.11.1-2 8.2.5.26-4 Table 5. LI-Form-1 8.8-1
+chrome-print,best-effort,a11y-full-part2,,ua1,false,6,353,7.1-8 7.2-20 7.18.1-2 7.18.5-2 7.1-5 7.1-3
+chrome-print,best-effort,a11y-full-part2,,ua2,false,12,424,Table 5. Document-content-1 8.8-1 8.11.1-2 Table 5. LI-Form-1 6.1-1 8.2.5.2-2 8.2.5.25-2 8.2.4-1 Table 5. Table-content-1 8.2.2-1 Table 5. LI-P-1 Table 5. LI-Link-1
+chrome-print,best-effort,a11y-full-part3,,ua1,false,4,931,7.1-3 7.1-5 7.21.7-2 7.1-8
+chrome-print,best-effort,a11y-full-part3,,ua2,false,8,955,8.4.5.8-2 8.2.2-1 8.8-1 8.2.4-1 8.2.5.2-2 8.11.1-2 Table 5. Table-content-1 6.1-1
+chrome-print,best-effort,full,,ua1,false,8,1626,7.2-20 7.1-8 7.1-5 7.2-43 7.18.5-2 7.1-3 7.18.1-2 7.21.7-2
+chrome-print,best-effort,full,,ua2,false,14,1765,8.2.5.2-2 8.2.2-1 Table 5. Table-content-1 Table 5. Document-content-1 Table 5. LI-Form-1 8.11.1-2 8.8-1 8.2.4-1 Table 5. LI-P-1 8.2.5.26-4 Table 5. LI-Link-1 6.1-1 8.2.5.25-2 8.4.5.8-2
+chrome-print,best-effort-warm-browser,full,,ua1,false,8,1626,7.1-8 7.21.7-2 7.2-43 7.18.1-2 7.18.5-2 7.1-5 7.2-20 7.1-3
+chrome-print,best-effort-warm-browser,full,,ua2,false,14,1765,8.2.5.25-2 Table 5. LI-P-1 8.2.4-1 8.2.2-1 8.2.5.26-4 8.11.1-2 Table 5. Table-content-1 Table 5. LI-Form-1 8.8-1 6.1-1 8.4.5.8-2 8.2.5.2-2 Table 5. Document-content-1 Table 5. LI-Link-1
+chrome-print,best-effort-warm-page,full,,ua1,false,8,1626,7.1-5 7.18.5-2 7.2-20 7.21.7-2 7.1-3 7.18.1-2 7.1-8 7.2-43
+chrome-print,best-effort-warm-page,full,,ua2,false,14,1765,Table 5. LI-Link-1 Table 5. LI-Form-1 6.1-1 8.2.5.26-4 Table 5. Document-content-1 Table 5. LI-P-1 8.8-1 8.11.1-2 8.4.5.8-2 Table 5. Table-content-1 8.2.5.2-2 8.2.5.25-2 8.2.2-1 8.2.4-1
+chrome-print,default,full,,ua1,false,6,677,7.1-8 7.18.5-2 7.1-5 7.21.7-2 7.2-43 7.18.1-2
+chrome-print,default,full,,ua2,false,8,753,8.2.5.25-2 6.1-1 8.2.4-1 8.11.1-2 Table 5. Table-content-1 8.2.5.26-4 8.4.5.8-2 8.2.5.2-2
+chrome-print,default-warm-browser,full,,ua1,false,6,677,7.18.5-2 7.1-8 7.21.7-2 7.1-5 7.18.1-2 7.2-43
+chrome-print,default-warm-browser,full,,ua2,false,8,753,8.2.5.2-2 8.2.5.26-4 Table 5. Table-content-1 6.1-1 8.2.5.25-2 8.4.5.8-2 8.11.1-2 8.2.4-1
+legivel,archive,full,ua2 4f,4f,true,0,0,
+legivel,archive,full,ua2 4f,ua1,false,4,97,7.18.5-1 7.1-5 6.1-1 5-2
+legivel,archive,full,ua2 4f,ua2,true,0,0,
+legivel,cache-fixed-label,feature-math,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,cache-fixed-label,feature-math,ua2,ua2,true,0,0,
+legivel,cache-fixed-label,feature-mermaid,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,cache-fixed-label,feature-mermaid,ua2,ua2,true,0,0,
+legivel,cache-fixed-label,full,ua2,ua1,false,4,97,7.18.5-1 7.1-5 5-2 6.1-1
+legivel,cache-fixed-label,full,ua2,ua2,true,0,0,
+legivel,cache-fixed-label,full-part1,ua2,ua1,false,4,43,7.1-5 6.1-1 7.18.5-1 5-2
+legivel,cache-fixed-label,full-part1,ua2,ua2,true,0,0,
+legivel,cache-fixed-label,full-part2,ua2,ua1,false,3,4,7.1-5 5-2 6.1-1
+legivel,cache-fixed-label,full-part2,ua2,ua2,true,0,0,
+legivel,cache-fixed-label,full-part3,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,cache-fixed-label,full-part3,ua2,ua2,true,0,0,
+legivel,cache-fresh-nonce,feature-math,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,cache-fresh-nonce,feature-math,ua2,ua2,true,0,0,
+legivel,cache-fresh-nonce,feature-mermaid,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,cache-fresh-nonce,feature-mermaid,ua2,ua2,true,0,0,
+legivel,cache-fresh-nonce,full,ua2,ua1,false,4,97,6.1-1 7.1-5 5-2 7.18.5-1
+legivel,cache-fresh-nonce,full,ua2,ua2,true,0,0,
+legivel,cache-fresh-nonce,full-part1,ua2,ua1,false,4,43,7.1-5 7.18.5-1 5-2 6.1-1
+legivel,cache-fresh-nonce,full-part1,ua2,ua2,true,0,0,
+legivel,cache-fresh-nonce,full-part2,ua2,ua1,false,3,4,6.1-1 5-2 7.1-5
+legivel,cache-fresh-nonce,full-part2,ua2,ua2,true,0,0,
+legivel,cache-fresh-nonce,full-part3,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,cache-fresh-nonce,full-part3,ua2,ua2,true,0,0,
+legivel,default,a11y-common,ua2,ua1,false,3,13,7.1-5 5-2 6.1-1
+legivel,default,a11y-common,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-arabic,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-feature-arabic,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-callouts,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-feature-callouts,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-cjk,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-feature-cjk,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-devanagari,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-feature-devanagari,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-header-footer,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,default,a11y-feature-header-footer,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-longtable,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,default,a11y-feature-longtable,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-math,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-feature-math,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-mermaid,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-feature-mermaid,ua2,ua2,true,0,0,
+legivel,default,a11y-feature-toc,ua2,ua1,false,3,13,7.18.5-1 5-2 6.1-1
+legivel,default,a11y-feature-toc,ua2,ua2,true,0,0,
+legivel,default,a11y-full,ua2,ua1,false,4,97,5-2 6.1-1 7.18.5-1 7.1-5
+legivel,default,a11y-full,ua2,ua2,true,0,0,
+legivel,default,a11y-full-part1,ua2,ua1,false,4,43,5-2 7.18.5-1 6.1-1 7.1-5
+legivel,default,a11y-full-part1,ua2,ua2,true,0,0,
+legivel,default,a11y-full-part2,ua2,ua1,false,3,4,5-2 6.1-1 7.1-5
+legivel,default,a11y-full-part2,ua2,ua2,true,0,0,
+legivel,default,a11y-full-part3,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,a11y-full-part3,ua2,ua2,true,0,0,
+legivel,default,common-nofootnotes,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,default,common-nofootnotes,ua2,ua2,true,0,0,
+legivel,default,feature-arabic,ua2,ua1,false,3,3,6.1-1 5-2 7.4.2-1
+legivel,default,feature-arabic,ua2,ua2,true,0,0,
+legivel,default,feature-callouts,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,feature-callouts,ua2,ua2,true,0,0,
+legivel,default,feature-cjk,ua2,ua1,false,3,3,5-2 6.1-1 7.4.2-1
+legivel,default,feature-cjk,ua2,ua2,true,0,0,
+legivel,default,feature-devanagari,ua2,ua1,false,3,3,5-2 6.1-1 7.4.2-1
+legivel,default,feature-devanagari,ua2,ua2,true,0,0,
+legivel,default,feature-header-footer,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,feature-header-footer,ua2,ua2,true,0,0,
+legivel,default,feature-longtable,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,feature-longtable,ua2,ua2,true,0,0,
+legivel,default,feature-math,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,feature-math,ua2,ua2,true,0,0,
+legivel,default,feature-mermaid,ua2,ua1,false,2,2,6.1-1 5-2
+legivel,default,feature-mermaid,ua2,ua2,true,0,0,
+legivel,default,feature-toc,ua2,ua1,false,3,13,5-2 6.1-1 7.18.5-1
+legivel,default,feature-toc,ua2,ua2,true,0,0,
+legivel,default,full,ua2,ua1,false,4,97,6.1-1 7.1-5 7.18.5-1 5-2
+legivel,default,full,ua2,ua2,true,0,0,
+legivel,default,full-part1,ua2,ua1,false,4,43,5-2 6.1-1 7.18.5-1 7.1-5
+legivel,default,full-part1,ua2,ua2,true,0,0,
+legivel,default,full-part2,ua2,ua1,false,3,4,7.1-5 6.1-1 5-2
+legivel,default,full-part2,ua2,ua2,true,0,0,
+legivel,default,full-part3,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,default,full-part3,ua2,ua2,true,0,0,
+legivel,default,rtl-feature-arabic,ua2,ua1,false,3,3,5-2 6.1-1 7.4.2-1
+legivel,default,rtl-feature-arabic,ua2,ua2,true,0,0,
+legivel,default,rtl-full,ua2,ua1,false,4,97,7.1-5 6.1-1 7.18.5-1 5-2
+legivel,default,rtl-full,ua2,ua2,true,0,0,
+legivel,default,rtl-full-part3,ua2,ua1,false,2,2,5-2 6.1-1
+legivel,default,rtl-full-part3,ua2,ua2,true,0,0,
+legivel,untagged,common-nofootnotes,,ua1,false,12,6399,7.18.5-2 6.2-1 7.18.4-1 7.18.1-3 5-1 7.18.3-1 7.18.5-1 7.1-3 6.1-1 7.1-11 7.1-10 7.18.1-2
+legivel,untagged,common-nofootnotes,,ua2,false,7,6423,8.2.1-1 8.11.2-1 8.2.2-1 6.2-1 5-1 8.9.3.3-1 8.8-1
+legivel,untagged,feature-arabic,,ua1,false,6,747,6.1-1 7.1-11 5-1 7.1-3 7.1-10 6.2-1
+legivel,untagged,feature-arabic,,ua2,false,6,748,6.2-1 5-1 8.11.2-1 8.2.2-1 8.2.1-1 8.8-1
+legivel,untagged,feature-callouts,,ua1,false,6,33,7.1-10 7.1-11 7.1-3 6.2-1 6.1-1 5-1
+legivel,untagged,feature-callouts,,ua2,false,6,33,8.8-1 8.2.1-1 5-1 8.2.2-1 8.11.2-1 6.2-1
+legivel,untagged,feature-cjk,,ua1,false,6,123,6.2-1 5-1 6.1-1 7.1-3 7.1-11 7.1-10
+legivel,untagged,feature-cjk,,ua2,false,6,126,8.11.2-1 8.2.1-1 6.2-1 8.2.2-1 5-1 8.8-1
+legivel,untagged,feature-devanagari,,ua1,false,6,202,7.1-11 7.1-3 7.1-10 5-1 6.2-1 6.1-1
+legivel,untagged,feature-devanagari,,ua2,false,6,203,8.2.2-1 8.8-1 5-1 6.2-1 8.11.2-1 8.2.1-1
+legivel,untagged,feature-header-footer,,ua1,false,6,65,7.1-3 7.1-11 6.1-1 5-1 6.2-1 7.1-10
+legivel,untagged,feature-header-footer,,ua2,false,6,67,5-1 6.2-1 8.11.2-1 8.2.1-1 8.2.2-1 8.8-1
+legivel,untagged,feature-longtable,,ua1,false,6,3114,6.1-1 7.1-10 6.2-1 7.1-3 5-1 7.1-11
+legivel,untagged,feature-longtable,,ua2,false,6,3114,5-1 8.8-1 8.11.2-1 8.2.1-1 6.2-1 8.2.2-1
+legivel,untagged,feature-math,,ua1,false,6,372,6.2-1 6.1-1 7.1-10 7.1-3 7.1-11 5-1
+legivel,untagged,feature-math,,ua2,false,6,380,8.2.1-1 8.8-1 5-1 8.11.2-1 6.2-1 8.2.2-1
+legivel,untagged,feature-mermaid,,ua1,false,6,762,7.1-11 7.1-3 7.1-10 6.1-1 6.2-1 5-1
+legivel,untagged,feature-mermaid,,ua2,false,6,770,8.2.1-1 8.8-1 6.2-1 5-1 8.11.2-1 8.2.2-1
+legivel,untagged,feature-toc,,ua1,false,10,259,7.18.5-2 7.1-3 7.18.3-1 7.18.5-1 6.2-1 7.18.1-2 7.1-11 7.1-10 6.1-1 5-1
+legivel,untagged,feature-toc,,ua2,false,7,247,8.9.3.3-1 8.8-1 8.2.2-1 5-1 8.2.1-1 6.2-1 8.11.2-1
+legivel,untagged,full,,ua1,false,12,9341,7.18.1-3 7.18.4-1 6.1-1 7.1-10 7.18.1-2 7.18.5-1 7.1-3 6.2-1 5-1 7.1-11 7.18.3-1 7.18.5-2
+legivel,untagged,full,,ua2,false,7,9213,8.8-1 6.2-1 5-1 8.11.2-1 8.9.3.3-1 8.2.2-1 8.2.1-1
+legivel,untagged,full-part1,,ua1,false,12,1530,7.1-11 6.2-1 7.18.1-2 7.18.5-1 7.18.4-1 7.18.1-3 7.1-3 6.1-1 7.18.3-1 5-1 7.18.5-2 7.1-10
+legivel,untagged,full-part1,,ua2,false,7,1483,8.11.2-1 6.2-1 8.2.2-1 8.8-1 5-1 8.2.1-1 8.9.3.3-1
+legivel,untagged,full-part2,,ua1,false,12,2811,7.18.1-3 6.2-1 6.1-1 7.1-10 7.1-11 7.18.4-1 7.1-3 7.18.1-2 7.18.5-2 7.18.5-1 7.18.3-1 5-1
+legivel,untagged,full-part2,,ua2,false,7,2815,6.2-1 8.8-1 8.11.2-1 5-1 8.2.1-1 8.9.3.3-1 8.2.2-1
+legivel,untagged,full-part3,,ua1,false,6,4576,6.1-1 6.2-1 7.1-11 7.1-10 7.1-3 5-1
+legivel,untagged,full-part3,,ua2,false,6,4595,8.2.2-1 5-1 8.8-1 6.2-1 8.2.1-1 8.11.2-1
+legivel,untagged,rtl-feature-arabic,,ua1,false,6,747,6.2-1 5-1 7.1-10 7.1-11 7.1-3 6.1-1
+legivel,untagged,rtl-feature-arabic,,ua2,false,6,748,8.8-1 8.2.2-1 8.2.1-1 8.11.2-1 5-1 6.2-1
+legivel,untagged,rtl-full,,ua1,false,12,9341,7.1-11 7.1-10 7.18.5-2 7.18.1-2 7.18.3-1 7.1-3 7.18.4-1 7.18.5-1 6.1-1 7.18.1-3 6.2-1 5-1
+legivel,untagged,rtl-full,,ua2,false,7,9213,8.2.1-1 8.2.2-1 8.9.3.3-1 6.2-1 5-1 8.8-1 8.11.2-1
+legivel,untagged,rtl-full-part3,,ua1,false,6,4576,6.1-1 7.1-11 7.1-10 6.2-1 5-1 7.1-3
+legivel,untagged,rtl-full-part3,,ua2,false,6,4595,6.2-1 8.2.2-1 5-1 8.2.1-1 8.11.2-1 8.8-1
+md-to-pdf,best-effort,a11y-common,,ua1,false,6,140,7.2-43 7.1-5 7.2-20 7.1-8 7.18.5-2 7.18.1-2
+md-to-pdf,best-effort,a11y-common,,ua2,false,10,246,8.11.1-2 8.2.5.25-2 8.8-1 Table 5. LI-Form-1 Table 5. LI-Link-1 8.2.4-1 8.2.5.26-4 6.1-1 Table 5. Document-content-1 8.2.5.2-2
+md-to-pdf,best-effort,a11y-feature-arabic,,ua1,false,2,501,7.1-8 7.21.7-2
+md-to-pdf,best-effort,a11y-feature-arabic,,ua2,false,5,505,8.8-1 8.2.5.2-2 8.4.5.8-2 6.1-1 8.11.1-2
+md-to-pdf,best-effort,a11y-feature-callouts,,ua1,false,2,6,7.1-3 7.1-8
+md-to-pdf,best-effort,a11y-feature-callouts,,ua2,false,6,10,8.2.2-1 6.1-1 8.2.5.2-2 Table 5. Document-content-1 8.11.1-2 8.8-1
+md-to-pdf,best-effort,a11y-feature-cjk,,ua1,false,1,1,7.1-8
+md-to-pdf,best-effort,a11y-feature-cjk,,ua2,false,4,7,8.11.1-2 6.1-1 8.8-1 8.2.5.2-2
+md-to-pdf,best-effort,a11y-feature-devanagari,,ua1,false,2,78,7.1-8 7.21.7-2
+md-to-pdf,best-effort,a11y-feature-devanagari,,ua2,false,5,82,8.2.5.2-2 8.8-1 6.1-1 8.11.1-2 8.4.5.8-2
+md-to-pdf,best-effort,a11y-feature-header-footer,,ua1,false,2,73,7.1-8 7.1-3
+md-to-pdf,best-effort,a11y-feature-header-footer,,ua2,false,5,78,8.8-1 8.2.5.2-2 8.2.2-1 8.11.1-2 6.1-1
+md-to-pdf,best-effort,a11y-feature-longtable,,ua1,false,1,1,7.1-8
+md-to-pdf,best-effort,a11y-feature-longtable,,ua2,false,4,4,8.11.1-2 6.1-1 8.2.5.2-2 8.8-1
+md-to-pdf,best-effort,a11y-feature-math,,ua1,false,2,369,7.1-8 7.1-3
+md-to-pdf,best-effort,a11y-feature-math,,ua2,false,5,380,6.1-1 8.2.5.2-2 8.8-1 8.2.2-1 8.11.1-2
+md-to-pdf,best-effort,a11y-feature-mermaid,,ua1,false,2,494,7.1-3 7.1-8
+md-to-pdf,best-effort,a11y-feature-mermaid,,ua2,false,6,506,8.2.2-1 6.1-1 8.11.1-2 8.2.5.2-2 8.8-1 Table 5. Document-content-1
+md-to-pdf,best-effort,a11y-feature-toc,,ua1,false,3,9,7.1-3 7.1-5 7.1-8
+md-to-pdf,best-effort,a11y-feature-toc,,ua2,false,8,36,6.1-1 8.11.1-2 8.8-1 8.2.5.25-2 Table 5. Document-content-1 8.2.4-1 8.2.2-1 8.2.5.2-2
+md-to-pdf,best-effort,a11y-full,,ua1,false,8,1594,7.1-3 7.18.1-2 7.1-8 7.21.7-2 7.2-43 7.18.5-2 7.2-20 7.1-5
+md-to-pdf,best-effort,a11y-full,,ua2,false,12,1716,8.2.5.25-2 6.1-1 8.4.5.8-2 8.2.5.2-2 8.2.4-1 Table 5. LI-Form-1 8.2.5.26-4 8.11.1-2 8.8-1 8.2.2-1 Table 5. LI-Link-1 Table 5. Document-content-1
+md-to-pdf,best-effort,a11y-full-part1,,ua1,false,7,314,7.1-3 7.1-5 7.2-20 7.2-43 7.18.1-2 7.18.5-2 7.1-8
+md-to-pdf,best-effort,a11y-full-part1,,ua2,false,10,360,8.2.2-1 Table 5. LI-Form-1 6.1-1 Table 5. Document-content-1 8.2.4-1 8.8-1 8.2.5.25-2 8.2.5.26-4 8.11.1-2 8.2.5.2-2
+md-to-pdf,best-effort,a11y-full-part2,,ua1,false,6,344,7.18.5-2 7.1-5 7.18.1-2 7.1-8 7.2-20 7.1-3
+md-to-pdf,best-effort,a11y-full-part2,,ua2,false,10,405,8.2.5.25-2 8.2.4-1 Table 5. LI-Link-1 Table 5. LI-Form-1 6.1-1 8.8-1 8.2.5.2-2 8.2.2-1 8.11.1-2 Table 5. Document-content-1
+md-to-pdf,best-effort,a11y-full-part3,,ua1,false,4,938,7.1-3 7.1-5 7.21.7-2 7.1-8
+md-to-pdf,best-effort,a11y-full-part3,,ua2,false,7,960,8.8-1 8.11.1-2 8.2.4-1 6.1-1 8.4.5.8-2 8.2.2-1 8.2.5.2-2
+md-to-pdf,best-effort,full,,ua1,false,8,1594,7.21.7-2 7.2-43 7.18.1-2 7.1-3 7.18.5-2 7.1-5 7.2-20 7.1-8
+md-to-pdf,best-effort,full,,ua2,false,12,1716,8.2.5.2-2 8.11.1-2 6.1-1 Table 5. Document-content-1 Table 5. LI-Form-1 Table 5. LI-Link-1 8.2.5.26-4 8.2.2-1 8.2.5.25-2 8.8-1 8.4.5.8-2 8.2.4-1
+md-to-pdf,default,full,,ua1,false,7,694,7.18.5-2 7.2-43 7.2-20 7.1-5 7.1-8 7.18.1-2 7.21.7-2
+md-to-pdf,default,full,,ua2,false,8,742,8.11.1-2 8.2.5.25-2 6.1-1 8.4.5.8-2 8.2.4-1 Table 5. LI-Form-1 8.2.5.2-2 8.2.5.26-4
+pandoc-typst,best-effort,full,,ua1,false,6,309,7.1-9 7.7-1 7.21.7-1 7.1-10 7.3-1 5-1
+pandoc-typst,best-effort,full,,ua2,false,10,549,8.11.2-1 8.8-1 8.4.5.8-1 8.2.5.2-2 8.2.5.14-1 6.1-1 8.2.5.8-1 Table 5. LBody-Lbl-1 8.11.1-1 5-1
+pandoc-typst,best-effort-ua1,a11y-common,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-common,ua1,ua2,false,10,251,Table 5. Document-Span-1 6.1-1 8.2.5.2-2 5-5 5-2 8.8-1 Table 5. BlockQuote-Span-1 8.2.5.8-1 Table 5. LBody-Lbl-1 8.2.5.14-1
+pandoc-typst,best-effort-ua1,a11y-feature-arabic,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-arabic,ua1,ua2,false,6,10,6.1-1 8.2.5.8-1 8.2.5.2-2 8.8-1 5-5 5-2
+pandoc-typst,best-effort-ua1,a11y-feature-callouts,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-callouts,ua1,ua2,false,8,9,8.2.5.2-2 8.2.5.8-1 5-2 6.1-1 8.8-1 5-5 Table 5. BlockQuote-Span-1 Table 5. Document-Span-1
+pandoc-typst,best-effort-ua1,a11y-feature-cjk,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-cjk,ua1,ua2,false,6,16,6.1-1 8.8-1 5-5 8.2.5.2-2 5-2 8.2.5.8-1
+pandoc-typst,best-effort-ua1,a11y-feature-devanagari,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-devanagari,ua1,ua2,false,6,10,8.2.5.8-1 6.1-1 8.8-1 8.2.5.2-2 5-2 5-5
+pandoc-typst,best-effort-ua1,a11y-feature-header-footer,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-header-footer,ua1,ua2,false,7,14,6.1-1 8.8-1 8.2.5.2-2 8.2.5.8-1 Table 5. Document-Span-1 5-5 5-2
+pandoc-typst,best-effort-ua1,a11y-feature-longtable,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-longtable,ua1,ua2,false,6,7,6.1-1 8.2.5.2-2 8.8-1 5-2 8.2.5.8-1 5-5
+pandoc-typst,best-effort-ua1,a11y-feature-mermaid,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-mermaid,ua1,ua2,false,7,32,8.8-1 6.1-1 5-5 5-2 Table 5. Document-Span-1 8.2.5.2-2 8.2.5.8-1
+pandoc-typst,best-effort-ua1,a11y-feature-toc,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-feature-toc,ua1,ua2,false,7,38,8.2.5.2-2 8.2.5.8-1 5-2 8.8-1 6.1-1 Table 5. Document-Span-1 5-5
+pandoc-typst,best-effort-ua1,a11y-full-part2,ua1,ua1,true,0,0,
+pandoc-typst,best-effort-ua1,a11y-full-part2,ua1,ua2,false,9,115,8.8-1 5-5 5-2 8.2.5.2-2 8.2.5.14-1 8.2.5.8-1 Table 5. Document-Span-1 6.1-1 Table 5. LBody-Lbl-1
+pandoc-typst,default,full,,ua1,false,5,289,7.21.7-1 7.1-10 5-1 7.7-1 7.1-9
+pandoc-typst,default,full,,ua2,false,10,375,6.1-1 Table 5. BlockQuote-Span-1 8.11.2-1 8.11.1-1 Table 5. LBody-Lbl-1 8.8-1 8.2.5.2-2 8.2.5.14-1 5-1 8.4.5.8-1
+pandoc-weasyprint,best-effort,a11y-common,ua2,ua1,false,4,24,7.2-20 6.1-1 5-2 7.18.5-1
+pandoc-weasyprint,best-effort,a11y-common,ua2,ua2,false,5,437,8.2.5.20-1 8.8-1 Table 5. Document-Span-1 8.2.5.25-1 Table 5. LI-P-1
+pandoc-weasyprint,best-effort,a11y-feature-arabic,ua2,ua1,false,2,2,5-2 6.1-1
+pandoc-weasyprint,best-effort,a11y-feature-arabic,ua2,ua2,false,2,10,8.8-1 8.2.5.25-1
+pandoc-weasyprint,best-effort,a11y-feature-callouts,ua2,ua1,false,2,2,5-2 6.1-1
+pandoc-weasyprint,best-effort,a11y-feature-callouts,ua2,ua2,false,2,5,8.2.5.25-1 8.8-1
+pandoc-weasyprint,best-effort,a11y-feature-cjk,ua2,ua1,false,2,2,6.1-1 5-2
+pandoc-weasyprint,best-effort,a11y-feature-cjk,ua2,ua2,false,2,18,8.8-1 8.2.5.25-1
+pandoc-weasyprint,best-effort,a11y-feature-devanagari,ua2,ua1,false,2,2,6.1-1 5-2
+pandoc-weasyprint,best-effort,a11y-feature-devanagari,ua2,ua2,false,2,10,8.8-1 8.2.5.25-1
+pandoc-weasyprint,best-effort,a11y-feature-header-footer,ua2,ua1,false,2,2,6.1-1 5-2
+pandoc-weasyprint,best-effort,a11y-feature-header-footer,ua2,ua2,false,2,14,8.8-1 8.2.5.25-1
+pandoc-weasyprint,best-effort,a11y-feature-longtable,ua2,ua1,false,2,2,5-2 6.1-1
+pandoc-weasyprint,best-effort,a11y-feature-longtable,ua2,ua2,false,2,5,8.2.5.25-1 8.8-1
+pandoc-weasyprint,best-effort,a11y-feature-math,ua2,ua1,false,3,7,6.1-1 5-2 7.3-1
+pandoc-weasyprint,best-effort,a11y-feature-math,ua2,ua2,false,3,44,8.2.5.25-1 8.8-1 8.2.5.28.2-1
+pandoc-weasyprint,best-effort,a11y-feature-mermaid,ua2,ua1,false,2,2,5-2 6.1-1
+pandoc-weasyprint,best-effort,a11y-feature-mermaid,ua2,ua2,false,2,38,8.2.5.25-1 8.8-1
+pandoc-weasyprint,best-effort,a11y-feature-toc,ua2,ua1,false,2,2,5-2 6.1-1
+pandoc-weasyprint,best-effort,a11y-feature-toc,ua2,ua2,false,2,52,8.2.5.25-1 8.8-1
+pandoc-weasyprint,best-effort,a11y-full,ua2,ua1,false,5,29,7.18.5-1 7.2-20 6.1-1 7.3-1 5-2
+pandoc-weasyprint,best-effort,a11y-full,ua2,ua2,false,6,511,Table 5. Document-Span-1 8.2.5.25-1 8.2.5.28.2-1 8.8-1 Table 5. LI-P-1 8.2.5.20-1
+pandoc-weasyprint,best-effort,a11y-full-part1,ua2,ua1,false,4,20,6.1-1 5-2 7.2-20 7.18.5-1
+pandoc-weasyprint,best-effort,a11y-full-part1,ua2,ua2,false,4,186,8.2.5.25-1 8.2.5.20-1 Table 5. LI-P-1 8.8-1
+pandoc-weasyprint,best-effort,a11y-full-part2,ua2,ua1,false,4,6,6.1-1 7.2-20 5-2 7.18.5-1
+pandoc-weasyprint,best-effort,a11y-full-part2,ua2,ua2,false,5,244,8.8-1 Table 5. Document-Span-1 Table 5. LI-P-1 8.2.5.20-1 8.2.5.25-1
+pandoc-weasyprint,best-effort,a11y-full-part3,ua2,ua1,false,3,7,7.3-1 5-2 6.1-1
+pandoc-weasyprint,best-effort,a11y-full-part3,ua2,ua2,false,3,91,8.8-1 8.2.5.28.2-1 8.2.5.25-1
+pandoc-weasyprint,best-effort,full,ua2,ua1,false,5,37,7.18.5-1 7.2-20 7.3-1 6.1-1 5-2
+pandoc-weasyprint,best-effort,full,ua2,ua2,false,6,519,Table 5. LI-P-1 8.2.5.28.2-1 8.8-1 8.2.5.20-1 Table 5. Document-Span-1 8.2.5.25-1
+pandoc-weasyprint,default,full,,ua1,false,9,6568,7.18.5-1 7.18.3-1 7.18.5-2 7.1-8 7.1-11 7.1-10 6.2-1 7.18.1-2 7.1-3
+pandoc-weasyprint,default,full,,ua2,false,8,6133,8.2.1-1 8.11.1-2 8.9.3.3-1 8.2.2-1 6.2-1 8.11.2-1 8.8-1 6.1-1

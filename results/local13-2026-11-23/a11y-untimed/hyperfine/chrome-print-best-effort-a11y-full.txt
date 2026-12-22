@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-a11y-full (1 run)
+               Value
+  Wall Time    1.310 s
+  Memory       882.4 MiB
+ 

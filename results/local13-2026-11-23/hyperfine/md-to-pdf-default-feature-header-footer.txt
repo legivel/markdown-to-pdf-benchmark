@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-default-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.589 s   ±   0.015 s      1.559 s   …   1.613 s
+  Memory       222.1 MiB ±     1.0 MiB    221.1 MiB …   224.1 MiB
+ 

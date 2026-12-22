@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    490.0 ms  ±     9.2 ms     475.1 ms  …   501.1 ms
+  Memory       221.4 MiB ±     0.8 MiB    220.5 MiB …   223.2 MiB
+ 

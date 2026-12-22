@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "metadata": {
+    "hyperfine_version": "2.0.0",
+    "start_time": "2026-11-23T18:10:52Z",
+    "platform": {
+      "os": "Darwin",
+      "architecture": "arm64"
+    }
+  },
+  "primary_metric": "time_wall_clock",
+  "results": [
+    {
+      "command": "timeout 300 bench/convert.sh pandoc-typst best-effort-ua1 corpus/a11y-pandoc/features/longtable.md outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-longtable.pdf",
+      "name": "pandoc-typst-best-effort-ua1-a11y-feature-longtable",
+      "measurements": [
+        {
+          "time_wall_clock": {
+            "value": 0.313210667,
+            "unit": "second"
+          },
+          "time_cpu": {
+            "value": 0.31218199999999996,
+            "unit": "second"
+          },
+          "time_user": {
+            "value": 0.265717,
+            "unit": "second"
+          },
+          "time_system": {
+            "value": 0.046465,
+            "unit": "second"
+          },
+          "memory_peak_resident": {
+            "value": 123699200.0,
+            "unit": "byte"
+          },
+          "cpu_cycles": {
+            "value": 3387688
+          },
+          "instructions": {
+            "value": 8707244
+          },
+          "exit_code": 0
+        }
+      ],
+      "summary": {
+        "cpu_cycles": {
+          "count": 1,
+          "mean": 3387688.0,
+          "stddev": null,
+          "median": 3387688.0,
+          "min": 3387688.0,
+          "max": 3387688.0
+        },
+        "instructions": {
+          "count": 1,
+          "mean": 8707244.0,
+          "stddev": null,
+          "median": 8707244.0,
+          "min": 8707244.0,
+          "max": 8707244.0
+        },
+        "memory_peak_resident": {
+          "unit": "byte",
+          "count": 1,
+          "mean": 123699200.0,
+          "stddev": null,
+          "median": 123699200.0,
+          "min": 123699200.0,
+          "max": 123699200.0
+        },
+        "time_cpu": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.31218199999999996,
+          "stddev": null,
+          "median": 0.31218199999999996,
+          "min": 0.31218199999999996,
+          "max": 0.31218199999999996
+        },
+        "time_system": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.046465,
+          "stddev": null,
+          "median": 0.046465,
+          "min": 0.046465,
+          "max": 0.046465
+        },
+        "time_user": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.265717,
+          "stddev": null,
+          "median": 0.265717,
+          "min": 0.265717,
+          "max": 0.265717
+        },
+        "time_wall_clock": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.313210667,
+          "stddev": null,
+          "median": 0.313210667,
+          "min": 0.313210667,
+          "max": 0.313210667
+        }
+      }
+    }
+  ]
+}

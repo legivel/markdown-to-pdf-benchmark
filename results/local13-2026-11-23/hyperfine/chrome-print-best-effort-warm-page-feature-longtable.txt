@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-warm-page-feature-longtable (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     66.8 ms  ±     1.7 ms      64.1 ms  …    71.0 ms
+  Memory         3.0 MiB ±     0.0 MiB      3.0 MiB …     3.0 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-full-part3 (1 run)
+               Value
+  Wall Time    1.695 s
+  Memory       559.3 MiB
+ 

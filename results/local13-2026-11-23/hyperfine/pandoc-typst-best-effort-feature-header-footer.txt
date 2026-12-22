@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    215.7 ms  ±     4.1 ms     207.9 ms  …   222.4 ms
+  Memory       110.8 MiB ±     0.0 MiB    110.8 MiB …   110.9 MiB
+ 

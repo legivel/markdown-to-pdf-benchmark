@@ -1,0 +1,16 @@
+/* Best-effort additions for the HTML routes (run 3; the audit of run 2 findings 2 and 5), loaded after
+   page.css by Pandoc + WeasyPrint best-effort and md-to-pdf best-effort; chrome-lib.mjs carries the same rules.
+   - Noto Sans Math last in the font list: it covers U+22C5 (dot operator) and U+21A9 (Pandoc's footnote back-link),
+     which fell back to Arial Unicode MS and .LastResort in the run 2.
+   - thead as a table-header-group (CSS 2.1 §17.2, header rows repeated on each page) and rows kept whole
+     (CSS Fragmentation, break-inside: avoid on table rows). */
+body { font-family: "Noto Serif", "Noto Naskh Arabic", "Noto Sans CJK SC", "Noto Sans Devanagari", "Noto Sans Math"; }
+code, pre { font-family: "Noto Sans Mono", "Noto Sans CJK SC", "Noto Sans Math", monospace; }
+table { display: table; overflow: visible; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+
+/* Run 7: with `title:` in the front matter, Pandoc's HTML template prints a title block (an <h1> in
+   header#title-block-header) above the document's own first heading. The PDF title comes from the metadata either way;
+   the block is hidden so that the page and the heading structure stay those of the source. Only Pandoc writes this id. */
+header#title-block-header { display: none; }

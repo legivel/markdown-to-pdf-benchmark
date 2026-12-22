@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    571.5 ms  ±     8.9 ms     558.8 ms  …   584.4 ms
+  Memory       238.6 MiB ±     0.7 MiB    238.1 MiB …   241.2 MiB
+ 

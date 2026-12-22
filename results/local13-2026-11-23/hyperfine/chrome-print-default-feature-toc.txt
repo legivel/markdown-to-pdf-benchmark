@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-feature-toc (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    497.5 ms  ±    10.2 ms     482.2 ms  …   515.8 ms
+  Memory       224.2 MiB ±     1.3 MiB    223.1 MiB …   227.6 MiB
+ 

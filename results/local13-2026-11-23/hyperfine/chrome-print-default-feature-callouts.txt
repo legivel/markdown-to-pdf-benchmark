@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-feature-callouts (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    485.9 ms  ±     8.7 ms     476.8 ms  …   499.8 ms
+  Memory       221.4 MiB ±     1.2 MiB    220.5 MiB …   223.5 MiB
+ 

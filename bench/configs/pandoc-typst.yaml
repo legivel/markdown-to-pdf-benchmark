@@ -1,0 +1,8 @@
+# Page setup of METHOD.md for Pandoc's typst route. The font list (Noto Serif plus the Noto
+# fallbacks for Arabic, CJK and Devanagari) is set in typst-fonts.typ: Pandoc 3.13's typst template takes one mainfont only.
+papersize: a4
+margin:
+  x: 20mm
+  y: 20mm
+fontsize: 11pt
+codefont: Noto Sans Mono

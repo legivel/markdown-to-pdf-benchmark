@@ -1,0 +1,5 @@
+Benchmark 1: legivel-cache-fixed-label-feature-mermaid (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     15.4 ms  ±     0.6 ms      14.6 ms  …    16.6 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.9 MiB …     2.9 MiB
+ 

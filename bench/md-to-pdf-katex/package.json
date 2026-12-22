@@ -1,0 +1,9 @@
+{
+  "name": "markdown-to-pdf-benchmark-md-to-pdf-katex",
+  "private": true,
+  "description": "md-to-pdf best-effort maths (run 7): the published marked-katex-extension with the KaTeX its peer range allows (below 0.19), kept apart from bench/node_modules (KaTeX 0.19.1 for the other routes).",
+  "dependencies": {
+    "katex": "0.18.10",
+    "marked-katex-extension": "5.1.13"
+  }
+}

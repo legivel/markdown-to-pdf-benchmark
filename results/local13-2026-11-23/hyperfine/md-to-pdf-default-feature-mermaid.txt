@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-default-feature-mermaid (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.600 s   ±   0.007 s      1.594 s   …   1.618 s
+  Memory       223.3 MiB ±     0.8 MiB    222.6 MiB …   225.0 MiB
+ 

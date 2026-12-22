@@ -1,0 +1,15 @@
+batch,requests,cpu_s,cpu_ms_per_request
+legivel-default-a11y-full-part2,1,0.05,50.0
+legivel-default-a11y-full-part1,1,0.02,20.0
+legivel-default-a11y-full,1,0.09,90.0
+legivel-default-a11y-feature-header-footer,1,0.00,0.0
+legivel-default-a11y-feature-longtable,1,0.02,20.0
+legivel-default-a11y-common,1,0.04,40.0
+legivel-default-a11y-feature-devanagari,1,0.00,0.0
+legivel-default-a11y-full-part3,1,0.03,30.0
+legivel-default-a11y-feature-math,1,0.01,10.0
+legivel-default-a11y-feature-arabic,1,0.01,10.0
+legivel-default-a11y-feature-mermaid,1,0.01,10.0
+legivel-default-a11y-feature-toc,1,0.01,10.0
+legivel-default-a11y-feature-cjk,1,0.01,10.0
+legivel-default-a11y-feature-callouts,1,0.01,10.0

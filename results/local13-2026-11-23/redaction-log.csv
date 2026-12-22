@@ -1,0 +1,298 @@
+file,title_before,title_after,strings_patched,bytes_before,bytes_after,size_ok,copied
+outputs-local13/chrome-print/best-effort-a11y-common.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",1,1286223,1286223,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,1,134910,134910,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-callouts.pdf,Callouts,Callouts,1,64009,64009,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-cjk.pdf,"17. Customer notices in Chinese, Japanese and Korean","17. Customer notices in Chinese, Japanese and Korean",1,426490,426490,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-devanagari.pdf,18. Customer notice in Hindi,18. Customer notice in Hindi,1,121049,121049,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,1,75679,75679,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-longtable.pdf,"14. Regional fitting log, January to March 2026","14. Regional fitting log, January to March 2026",1,490703,490703,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,1,140392,140392,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,1,494255,494255,True,True
+outputs-local13/chrome-print/best-effort-a11y-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,1,191952,191952,True,True
+outputs-local13/chrome-print/best-effort-a11y-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",1,632480,632480,True,True
+outputs-local13/chrome-print/best-effort-a11y-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",1,848977,848977,True,True
+outputs-local13/chrome-print/best-effort-a11y-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",1,1254460,1254460,True,True
+outputs-local13/chrome-print/best-effort-a11y-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",1,2368377,2368377,True,True
+outputs-local13/chrome-print/best-effort-common-nofootnotes.pdf,md-chrome-24154-1795461390294-ia5k4dv5dqh.html,"Ardleigh Grid operations handbook, March 2026",2,1250485,1250485,True,True
+outputs-local13/chrome-print/best-effort-feature-arabic.pdf,md-chrome-65166-1795460176472-c1qmmyvlbd.html,16. Customer notice in Arabic,2,134941,134941,True,True
+outputs-local13/chrome-print/best-effort-feature-callouts.pdf,md-chrome-9819-1795458961842-6d4d90djapi.html,Callouts,2,64046,64046,True,True
+outputs-local13/chrome-print/best-effort-feature-cjk.pdf,md-chrome-98762-1795458708585-9uxn65sb0xt.html,"17. Customer notices in Chinese, Japanese and Korean",2,426523,426523,True,True
+outputs-local13/chrome-print/best-effort-feature-devanagari.pdf,md-chrome-61730-1795457902719-jfh65a8r8k.html,18. Customer notice in Hindi,2,121068,121068,True,True
+outputs-local13/chrome-print/best-effort-feature-header-footer.pdf,md-chrome-98460-1795460754587-foekd4gg0v.html,Running header and page numbers,2,75693,75693,True,True
+outputs-local13/chrome-print/best-effort-feature-longtable.pdf,md-chrome-68868-1795458008315-0w0u3z8i9sl.html,"14. Regional fitting log, January to March 2026",2,490702,490702,True,True
+outputs-local13/chrome-print/best-effort-feature-math.pdf,md-chrome-43995-1795457474784-xwo7y2uy1ec.html,Ardleigh Grid formulas,2,140416,140416,True,True
+outputs-local13/chrome-print/best-effort-feature-mermaid.pdf,md-chrome-81714-1795460461398-zdrspptwdmh.html,Ardleigh Grid diagrams,2,494388,494388,True,True
+outputs-local13/chrome-print/best-effort-feature-toc.pdf,md-chrome-23726-1795459222889-pd1wex83xje.html,Ardleigh Grid procedures,2,191974,191974,True,True
+outputs-local13/chrome-print/best-effort-full-part1.pdf,md-chrome-90976-1795460605869-36b23q7vsaj.html,"Ardleigh Grid operations handbook, March 2026",2,632566,632566,True,True
+outputs-local13/chrome-print/best-effort-full-part2.pdf,md-chrome-76655-1795458197369-p6wgx6si83.html,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,848975,848975,True,True
+outputs-local13/chrome-print/best-effort-full-part3.pdf,md-chrome-11872-1795461107237-lfcpjh812p9.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1254450,1254450,True,True
+outputs-local13/chrome-print/best-effort-full.pdf,md-chrome-31670-1795459487542-whk59lcakmr.html,"Ardleigh Grid operations handbook, March 2026",2,2368421,2368421,True,True
+outputs-local13/chrome-print/best-effort-rtl-feature-arabic.pdf,md-chrome-74548-1795458155169-07gkx0iy4q3b.html,16. Customer notice in Arabic,2,135087,135087,True,True
+outputs-local13/chrome-print/best-effort-rtl-full-part3.pdf,md-chrome-33623-1795461599404-6ovq36ffb9r.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1254605,1254605,True,True
+outputs-local13/chrome-print/best-effort-rtl-full.pdf,md-chrome-57982-1795457811190-tnymwgvtdeh.html,"Ardleigh Grid operations handbook, March 2026",2,2368682,2368682,True,True
+outputs-local13/chrome-print/best-effort-static-fonts-feature-arabic.pdf,md-chrome-86911-1795460564819-6dw74stmnq5.html,16. Customer notice in Arabic,2,40857,40857,True,True
+outputs-local13/chrome-print/best-effort-static-fonts-feature-devanagari.pdf,md-chrome-51696-1795459854625-led38fu2d4i.html,18. Customer notice in Hindi,2,30437,30437,True,True
+outputs-local13/chrome-print/best-effort-static-fonts-rtl-feature-arabic.pdf,md-chrome-8250-1795458947016-891d6ednzgm.html,16. Customer notice in Arabic,2,40993,40993,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-common-nofootnotes.pdf,md-chrome-80178-1795458300503-m61alotnlg.html,"Ardleigh Grid operations handbook, March 2026",2,1250484,1250484,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-arabic.pdf,md-chrome-52510-1795459860414-r1w0sih44p.html,16. Customer notice in Arabic,2,134941,134941,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-callouts.pdf,md-chrome-4077-1795458849455-y3ecliezrt.html,Callouts,2,64045,64045,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-cjk.pdf,md-chrome-75386-1795458176383-kwgcuj0bd6p.html,"17. Customer notices in Chinese, Japanese and Korean",2,426523,426523,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-devanagari.pdf,md-chrome-38645-1795461693749-mlxdthsxkt.html,18. Customer notice in Hindi,2,121068,121068,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-header-footer.pdf,md-chrome-76987-1795460328489-i12d63o34d.html,Running header and page numbers,2,75693,75693,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-longtable.pdf,md-chrome-84858-1795458421987-y0jy5hny9k.html,"14. Regional fitting log, January to March 2026",2,490701,490701,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-math.pdf,md-chrome-17268-1795459163052-cmld2m5m7r.html,Ardleigh Grid formulas,2,140415,140415,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-mermaid.pdf,md-chrome-41400-1795461750512-mje1ebpu7j.html,Ardleigh Grid diagrams,2,494314,494314,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-feature-toc.pdf,md-chrome-88501-1795460579140-wxzbupt3v9.html,Ardleigh Grid procedures,2,191973,191973,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-full-part1.pdf,md-chrome-17757-1795461231818-3l2zhomv9jd.html,"Ardleigh Grid operations handbook, March 2026",2,632624,632624,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-full-part2.pdf,md-chrome-66035-1795460194407-5vwcmyazij.html,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,848972,848972,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-full-part3.pdf,md-chrome-75751-1795460322724-4dluxkembuj.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1254450,1254450,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-full.pdf,md-chrome-5627-1795460995331-r51zfcp16od.html,"Ardleigh Grid operations handbook, March 2026",2,2368386,2368386,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-rtl-feature-arabic.pdf,md-chrome-25774-1795459298612-gno49p0ihy.html,16. Customer notice in Arabic,2,135085,135085,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-rtl-full-part3.pdf,md-chrome-13415-1795459080678-y2je57u7cg.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1254604,1254604,True,True
+outputs-local13/chrome-print/best-effort-warm-browser-rtl-full.pdf,md-chrome-26301-1795459318323-lrpluus8uh.html,"Ardleigh Grid operations handbook, March 2026",2,2368617,2368617,True,True
+outputs-local13/chrome-print/best-effort-warm-page-common-nofootnotes.pdf,md-chrome-warm-21974.html,"Ardleigh Grid operations handbook, March 2026",2,1250464,1250464,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-arabic.pdf,md-chrome-warm-61855.html,16. Customer notice in Arabic,2,134921,134921,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-callouts.pdf,md-chrome-warm-35707.html,Callouts,2,64026,64026,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-cjk.pdf,md-chrome-warm-36513.html,"17. Customer notices in Chinese, Japanese and Korean",2,426502,426502,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-devanagari.pdf,md-chrome-warm-13935.html,18. Customer notice in Hindi,2,121048,121048,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-header-footer.pdf,md-chrome-warm-71030.html,Running header and page numbers,2,75673,75673,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-longtable.pdf,md-chrome-warm-4315.html,"14. Regional fitting log, January to March 2026",2,490680,490680,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-math.pdf,md-chrome-warm-42919.html,Ardleigh Grid formulas,2,140395,140395,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-mermaid.pdf,md-chrome-warm-73275.html,Ardleigh Grid diagrams,2,494231,494231,True,True
+outputs-local13/chrome-print/best-effort-warm-page-feature-toc.pdf,md-chrome-warm-39136.html,Ardleigh Grid procedures,2,191953,191953,True,True
+outputs-local13/chrome-print/best-effort-warm-page-full-part1.pdf,md-chrome-warm-95199.html,"Ardleigh Grid operations handbook, March 2026",2,632466,632466,True,True
+outputs-local13/chrome-print/best-effort-warm-page-full-part2.pdf,md-chrome-warm-63925.html,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,848929,848929,True,True
+outputs-local13/chrome-print/best-effort-warm-page-full-part3.pdf,md-chrome-warm-15479.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1254429,1254429,True,True
+outputs-local13/chrome-print/best-effort-warm-page-full.pdf,md-chrome-warm-53002.html,"Ardleigh Grid operations handbook, March 2026",2,2368449,2368449,True,True
+outputs-local13/chrome-print/best-effort-warm-page-rtl-feature-arabic.pdf,md-chrome-warm-14287.html,16. Customer notice in Arabic,2,135065,135065,True,True
+outputs-local13/chrome-print/best-effort-warm-page-rtl-full-part3.pdf,md-chrome-warm-46825.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1254584,1254584,True,True
+outputs-local13/chrome-print/best-effort-warm-page-rtl-full.pdf,md-chrome-warm-32288.html,"Ardleigh Grid operations handbook, March 2026",2,2368572,2368572,True,True
+outputs-local13/chrome-print/default-common-nofootnotes.pdf,md-chrome-75626-1795460315918-xt1d2subw3p.html,"Ardleigh Grid operations handbook, March 2026",2,1228908,1228908,True,True
+outputs-local13/chrome-print/default-feature-arabic.pdf,md-chrome-66517-1795457983955-4k5p0wzbxth.html,16. Customer notice in Arabic,2,134369,134369,True,True
+outputs-local13/chrome-print/default-feature-callouts.pdf,md-chrome-37830-1795461686083-fad41mgcgtt.html,Callouts,2,44804,44804,True,True
+outputs-local13/chrome-print/default-feature-cjk.pdf,md-chrome-44867-1795457487334-xln8qoxq6tq.html,"17. Customer notices in Chinese, Japanese and Korean",2,425605,425605,True,True
+outputs-local13/chrome-print/default-feature-devanagari.pdf,md-chrome-72245-1795460255843-ou8l6o5jf39.html,18. Customer notice in Hindi,2,120435,120435,True,True
+outputs-local13/chrome-print/default-feature-header-footer.pdf,md-chrome-35581-1795461650028-a6dniuvmpp.html,Running header and page numbers,2,71159,71159,True,True
+outputs-local13/chrome-print/default-feature-longtable.pdf,md-chrome-54273-1795459884719-k1t0z16i2fk.html,"14. Regional fitting log, January to March 2026",2,490375,490375,True,True
+outputs-local13/chrome-print/default-feature-math.pdf,md-chrome-9585-1795461085237-phj8dhaulor.html,Ardleigh Grid formulas,2,127187,127187,True,True
+outputs-local13/chrome-print/default-feature-mermaid.pdf,md-chrome-21661-1795459205586-rtefbzyh75.html,Ardleigh Grid diagrams,2,116387,116387,True,True
+outputs-local13/chrome-print/default-feature-toc.pdf,md-chrome-42702-1795461762818-fikgy4desgh.html,Ardleigh Grid procedures,2,177735,177735,True,True
+outputs-local13/chrome-print/default-full-part1.pdf,md-chrome-67340-1795460207240-69jmw8b9gsp.html,"Ardleigh Grid operations handbook, March 2026",2,399879,399879,True,True
+outputs-local13/chrome-print/default-full-part2.pdf,md-chrome-65640-1795457972285-j4rtmofuxrm.html,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,601370,601370,True,True
+outputs-local13/chrome-print/default-full-part3.pdf,md-chrome-45751-1795457500989-plyagwiiqp.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1225730,1225730,True,True
+outputs-local13/chrome-print/default-full.pdf,md-chrome-77555-1795458213085-y97qn3t1exe.html,"Ardleigh Grid operations handbook, March 2026",2,1857116,1857116,True,True
+outputs-local13/chrome-print/default-warm-browser-common-nofootnotes.pdf,md-chrome-48719-1795457592717-n373ij2sy4.html,"Ardleigh Grid operations handbook, March 2026",2,1228907,1228907,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-arabic.pdf,md-chrome-96505-1795460739513-z6i36q0jygi.html,16. Customer notice in Arabic,2,134369,134369,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-callouts.pdf,md-chrome-21786-1795459207967-k5bpx2bxie.html,Callouts,2,44803,44803,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-cjk.pdf,md-chrome-77479-1795460331795-8vtr0vfi9jq.html,"17. Customer notices in Chinese, Japanese and Korean",2,425605,425605,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-devanagari.pdf,md-chrome-19705-1795459192685-yj7qk9776u7.html,18. Customer notice in Hindi,2,120435,120435,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-header-footer.pdf,md-chrome-32781-1795459505294-som0vhxvfq.html,Running header and page numbers,2,71159,71159,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-longtable.pdf,md-chrome-37794-1795459579445-h4t7tjt0ce.html,"14. Regional fitting log, January to March 2026",2,490374,490374,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-math.pdf,md-chrome-99598-1795458722238-knw88ouyvz.html,Ardleigh Grid formulas,2,127187,127187,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-mermaid.pdf,md-chrome-31799-1795459490938-ww4zuwjijlo.html,Ardleigh Grid diagrams,2,116388,116388,True,True
+outputs-local13/chrome-print/default-warm-browser-feature-toc.pdf,md-chrome-21481-1795461347258-o2929shxx2.html,Ardleigh Grid procedures,2,177734,177734,True,True
+outputs-local13/chrome-print/default-warm-browser-full-part1.pdf,md-chrome-18447-1795459167777-xru4hyfxlth.html,"Ardleigh Grid operations handbook, March 2026",2,399879,399879,True,True
+outputs-local13/chrome-print/default-warm-browser-full-part2.pdf,md-chrome-89019-1795460582629-t0ab1l3jty.html,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,601369,601369,True,True
+outputs-local13/chrome-print/default-warm-browser-full-part3.pdf,md-chrome-19476-1795461303354-1aq65affvw1.html,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1225731,1225731,True,True
+outputs-local13/chrome-print/default-warm-browser-full.pdf,md-chrome-61579-1795460112982-wcd92xcp5s.html,"Ardleigh Grid operations handbook, March 2026",2,1857115,1857115,True,True
+outputs-local13/legivel/archive-full.pdf,,,0,467221,467221,True,True
+outputs-local13/legivel/cache-fixed-label-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,0,64412,64412,True,True
+outputs-local13/legivel/cache-fixed-label-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,52526,52526,True,True
+outputs-local13/legivel/cache-fixed-label-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,104226,104226,True,True
+outputs-local13/legivel/cache-fixed-label-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,130030,130030,True,True
+outputs-local13/legivel/cache-fixed-label-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,253383,253383,True,True
+outputs-local13/legivel/cache-fixed-label-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,464620,464620,True,True
+outputs-local13/legivel/cache-fresh-nonce-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,0,64409,64409,True,True
+outputs-local13/legivel/cache-fresh-nonce-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,52621,52621,True,True
+outputs-local13/legivel/cache-fresh-nonce-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,104347,104347,True,True
+outputs-local13/legivel/cache-fresh-nonce-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,130027,130027,True,True
+outputs-local13/legivel/cache-fresh-nonce-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,253389,253389,True,True
+outputs-local13/legivel/cache-fresh-nonce-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,464757,464757,True,True
+outputs-local13/legivel/default-a11y-common.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,244675,244675,True,True
+outputs-local13/legivel/default-a11y-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,0,28751,28751,True,True
+outputs-local13/legivel/default-a11y-feature-callouts.pdf,Callouts,Callouts,0,11789,11789,True,True
+outputs-local13/legivel/default-a11y-feature-cjk.pdf,"17. Customer notices in Chinese, Japanese and Korean","17. Customer notices in Chinese, Japanese and Korean",0,78403,78403,True,True
+outputs-local13/legivel/default-a11y-feature-devanagari.pdf,18. Customer notice in Hindi,18. Customer notice in Hindi,0,21969,21969,True,True
+outputs-local13/legivel/default-a11y-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,0,14433,14433,True,True
+outputs-local13/legivel/default-a11y-feature-longtable.pdf,"14. Regional fitting log, January to March 2026","14. Regional fitting log, January to March 2026",0,89894,89894,True,True
+outputs-local13/legivel/default-a11y-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,0,60658,60658,True,True
+outputs-local13/legivel/default-a11y-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,52236,52236,True,True
+outputs-local13/legivel/default-a11y-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,0,28184,28184,True,True
+outputs-local13/legivel/default-a11y-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,103070,103070,True,True
+outputs-local13/legivel/default-a11y-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,129911,129911,True,True
+outputs-local13/legivel/default-a11y-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,250255,250255,True,True
+outputs-local13/legivel/default-a11y-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,460478,460478,True,True
+outputs-local13/legivel/default-common-nofootnotes.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,241159,241159,True,True
+outputs-local13/legivel/default-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,0,28775,28775,True,True
+outputs-local13/legivel/default-feature-callouts.pdf,Callouts,Callouts,0,11789,11789,True,True
+outputs-local13/legivel/default-feature-cjk.pdf,"17. Customer notices in Chinese, Japanese and Korean","17. Customer notices in Chinese, Japanese and Korean",0,78399,78399,True,True
+outputs-local13/legivel/default-feature-devanagari.pdf,18. Customer notice in Hindi,18. Customer notice in Hindi,0,21976,21976,True,True
+outputs-local13/legivel/default-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,0,14433,14433,True,True
+outputs-local13/legivel/default-feature-longtable.pdf,"14. Regional fitting log, January to March 2026","14. Regional fitting log, January to March 2026",0,89894,89894,True,True
+outputs-local13/legivel/default-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,0,60660,60660,True,True
+outputs-local13/legivel/default-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,52322,52322,True,True
+outputs-local13/legivel/default-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,0,28185,28185,True,True
+outputs-local13/legivel/default-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,103142,103142,True,True
+outputs-local13/legivel/default-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,129931,129931,True,True
+outputs-local13/legivel/default-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,250255,250255,True,True
+outputs-local13/legivel/default-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,460499,460499,True,True
+outputs-local13/legivel/default-rtl-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,0,28786,28786,True,True
+outputs-local13/legivel/default-rtl-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,250298,250298,True,True
+outputs-local13/legivel/default-rtl-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,460572,460572,True,True
+outputs-local13/legivel/untagged-common-nofootnotes.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,173785,173785,True,True
+outputs-local13/legivel/untagged-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,0,27762,27762,True,True
+outputs-local13/legivel/untagged-feature-callouts.pdf,Callouts,Callouts,0,11019,11019,True,True
+outputs-local13/legivel/untagged-feature-cjk.pdf,"17. Customer notices in Chinese, Japanese and Korean","17. Customer notices in Chinese, Japanese and Korean",0,77702,77702,True,True
+outputs-local13/legivel/untagged-feature-devanagari.pdf,18. Customer notice in Hindi,18. Customer notice in Hindi,0,21389,21389,True,True
+outputs-local13/legivel/untagged-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,0,13543,13543,True,True
+outputs-local13/legivel/untagged-feature-longtable.pdf,"14. Regional fitting log, January to March 2026","14. Regional fitting log, January to March 2026",0,63406,63406,True,True
+outputs-local13/legivel/untagged-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,0,33649,33649,True,True
+outputs-local13/legivel/untagged-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,49738,49738,True,True
+outputs-local13/legivel/untagged-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,0,24030,24030,True,True
+outputs-local13/legivel/untagged-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,80277,80277,True,True
+outputs-local13/legivel/untagged-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,100605,100605,True,True
+outputs-local13/legivel/untagged-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,198638,198638,True,True
+outputs-local13/legivel/untagged-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,350517,350517,True,True
+outputs-local13/legivel/untagged-rtl-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,0,27762,27762,True,True
+outputs-local13/legivel/untagged-rtl-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,198638,198638,True,True
+outputs-local13/legivel/untagged-rtl-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,350517,350517,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-common.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",1,1270187,1270187,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,1,134738,134738,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-callouts.pdf,Callouts,Callouts,1,58995,58995,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-cjk.pdf,"17. Customer notices in Chinese, Japanese and Korean","17. Customer notices in Chinese, Japanese and Korean",1,426493,426493,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-devanagari.pdf,18. Customer notice in Hindi,18. Customer notice in Hindi,1,121053,121053,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,1,75700,75700,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-longtable.pdf,"14. Regional fitting log, January to March 2026","14. Regional fitting log, January to March 2026",1,477655,477655,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,1,140390,140390,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,1,494040,494040,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,1,188581,188581,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",1,616000,616000,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",1,849561,849561,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",1,1240194,1240194,True,True
+outputs-local13/md-to-pdf/best-effort-a11y-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",1,2343215,2343215,True,True
+outputs-local13/md-to-pdf/best-effort-common-nofootnotes.pdf,localhost:59357<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,1246556,1246556,True,True
+outputs-local13/md-to-pdf/best-effort-feature-arabic.pdf,localhost:62746<tmp>/doc.md#,16. Customer notice in Arabic,2,134817,134817,True,True
+outputs-local13/md-to-pdf/best-effort-feature-callouts.pdf,localhost:52107<tmp>/doc.md#,Callouts,2,59073,59073,True,True
+outputs-local13/md-to-pdf/best-effort-feature-cjk.pdf,localhost:51465<tmp>/doc.md#,"17. Customer notices in Chinese, Japanese and Korean",2,426569,426569,True,True
+outputs-local13/md-to-pdf/best-effort-feature-devanagari.pdf,localhost:65325<tmp>/doc.md#,18. Customer notice in Hindi,2,121105,121105,True,True
+outputs-local13/md-to-pdf/best-effort-feature-header-footer.pdf,localhost:61157<tmp>/doc.md#,Running header and page numbers,2,75755,75755,True,True
+outputs-local13/md-to-pdf/best-effort-feature-longtable.pdf,localhost:58119<tmp>/doc.md#,"14. Regional fitting log, January to March 2026",2,477694,477694,True,True
+outputs-local13/md-to-pdf/best-effort-feature-math.pdf,localhost:62376<tmp>/doc.md#,Ardleigh Grid formulas,2,140454,140454,True,True
+outputs-local13/md-to-pdf/best-effort-feature-mermaid.pdf,localhost:64648<tmp>/doc.md#,Ardleigh Grid diagrams,2,494113,494113,True,True
+outputs-local13/md-to-pdf/best-effort-feature-toc.pdf,localhost:58317<tmp>/doc.md#,Ardleigh Grid procedures,2,188643,188643,True,True
+outputs-local13/md-to-pdf/best-effort-full-part1.pdf,localhost:61621<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,616062,616062,True,True
+outputs-local13/md-to-pdf/best-effort-full-part2.pdf,localhost:62898<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,849591,849591,True,True
+outputs-local13/md-to-pdf/best-effort-full-part3.pdf,localhost:53098<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1240224,1240224,True,True
+outputs-local13/md-to-pdf/best-effort-full.pdf,localhost:53376<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,2343297,2343297,True,True
+outputs-local13/md-to-pdf/best-effort-rtl-feature-arabic.pdf,localhost:50505<tmp>/doc.md#,16. Customer notice in Arabic,2,134955,134955,True,True
+outputs-local13/md-to-pdf/best-effort-rtl-full-part3.pdf,localhost:51316<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1240364,1240364,True,True
+outputs-local13/md-to-pdf/best-effort-rtl-full.pdf,localhost:50910<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,2343337,2343337,True,True
+outputs-local13/md-to-pdf/best-effort-static-fonts-feature-arabic.pdf,localhost:64356<tmp>/doc.md#,16. Customer notice in Arabic,2,40728,40728,True,True
+outputs-local13/md-to-pdf/best-effort-static-fonts-feature-devanagari.pdf,localhost:54597<tmp>/doc.md#,18. Customer notice in Hindi,2,30473,30473,True,True
+outputs-local13/md-to-pdf/best-effort-static-fonts-rtl-feature-arabic.pdf,localhost:51829<tmp>/doc.md#,16. Customer notice in Arabic,2,40865,40865,True,True
+outputs-local13/md-to-pdf/default-common-nofootnotes.pdf,localhost:61404<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,1220693,1220693,True,True
+outputs-local13/md-to-pdf/default-feature-arabic.pdf,localhost:61279<tmp>/doc.md#,16. Customer notice in Arabic,2,134244,134244,True,True
+outputs-local13/md-to-pdf/default-feature-callouts.pdf,localhost:59113<tmp>/doc.md#,Callouts,2,44841,44841,True,True
+outputs-local13/md-to-pdf/default-feature-cjk.pdf,localhost:63590<tmp>/doc.md#,"17. Customer notices in Chinese, Japanese and Korean",2,425651,425651,True,True
+outputs-local13/md-to-pdf/default-feature-devanagari.pdf,localhost:51038<tmp>/doc.md#,18. Customer notice in Hindi,2,120471,120471,True,True
+outputs-local13/md-to-pdf/default-feature-header-footer.pdf,localhost:58635<tmp>/doc.md#,Running header and page numbers,2,71219,71219,True,True
+outputs-local13/md-to-pdf/default-feature-longtable.pdf,localhost:52671<tmp>/doc.md#,"14. Regional fitting log, January to March 2026",2,467676,467676,True,True
+outputs-local13/md-to-pdf/default-feature-math.pdf,localhost:63739<tmp>/doc.md#,Ardleigh Grid formulas,2,127225,127225,True,True
+outputs-local13/md-to-pdf/default-feature-mermaid.pdf,localhost:64503<tmp>/doc.md#,Ardleigh Grid diagrams,2,116771,116771,True,True
+outputs-local13/md-to-pdf/default-feature-toc.pdf,localhost:64129<tmp>/doc.md#,Ardleigh Grid procedures,2,177336,177336,True,True
+outputs-local13/md-to-pdf/default-full-part1.pdf,localhost:58792<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,399677,399677,True,True
+outputs-local13/md-to-pdf/default-full-part2.pdf,localhost:65450<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026 (part 2)",2,616591,616591,True,True
+outputs-local13/md-to-pdf/default-full-part3.pdf,localhost:54251<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026 (part 3)",2,1202583,1202583,True,True
+outputs-local13/md-to-pdf/default-full.pdf,localhost:50075<tmp>/doc.md#,"Ardleigh Grid operations handbook, March 2026",2,1849099,1849099,True,True
+outputs-local13/pandoc-typst/best-effort-common-nofootnotes.pdf,,,0,714512,714512,True,True
+outputs-local13/pandoc-typst/best-effort-feature-arabic.pdf,,,0,61394,61394,True,True
+outputs-local13/pandoc-typst/best-effort-feature-callouts.pdf,,,0,17447,17447,True,True
+outputs-local13/pandoc-typst/best-effort-feature-cjk.pdf,,,0,86319,86319,True,True
+outputs-local13/pandoc-typst/best-effort-feature-devanagari.pdf,,,0,43227,43227,True,True
+outputs-local13/pandoc-typst/best-effort-feature-header-footer.pdf,,,0,25687,25687,True,True
+outputs-local13/pandoc-typst/best-effort-feature-longtable.pdf,,,0,241568,241568,True,True
+outputs-local13/pandoc-typst/best-effort-feature-math.pdf,,,0,61607,61607,True,True
+outputs-local13/pandoc-typst/best-effort-feature-mermaid.pdf,,,0,177042,177042,True,True
+outputs-local13/pandoc-typst/best-effort-feature-toc.pdf,,,0,60538,60538,True,True
+outputs-local13/pandoc-typst/best-effort-full-part1.pdf,,,0,271648,271648,True,True
+outputs-local13/pandoc-typst/best-effort-full-part2.pdf,,,0,389666,389666,True,True
+outputs-local13/pandoc-typst/best-effort-full-part3.pdf,,,0,472932,472932,True,True
+outputs-local13/pandoc-typst/best-effort-full.pdf,,,0,1083239,1083239,True,True
+outputs-local13/pandoc-typst/best-effort-rtl-feature-arabic.pdf,,,0,61429,61429,True,True
+outputs-local13/pandoc-typst/best-effort-rtl-full-part3.pdf,,,0,473113,473113,True,True
+outputs-local13/pandoc-typst/best-effort-rtl-full.pdf,,,0,1083416,1083416,True,True
+outputs-local13/pandoc-typst/best-effort-static-fonts-feature-arabic.pdf,,,0,60691,60691,True,True
+outputs-local13/pandoc-typst/best-effort-static-fonts-feature-devanagari.pdf,,,0,42223,42223,True,True
+outputs-local13/pandoc-typst/best-effort-static-fonts-rtl-feature-arabic.pdf,,,0,60726,60726,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-common.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,733703,733703,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-arabic.pdf,Customer notice in Arabic,Customer notice in Arabic,0,62192,62192,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-callouts.pdf,Callouts,Callouts,0,17895,17895,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-cjk.pdf,"Customer notices in Chinese, Japanese and Korean","Customer notices in Chinese, Japanese and Korean",0,87131,87131,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-devanagari.pdf,Customer notice in Hindi,Customer notice in Hindi,0,44146,44146,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,0,26153,26153,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-longtable.pdf,"Regional fitting log, January to March 2026","Regional fitting log, January to March 2026",0,243212,243212,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,183068,183068,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,0,61088,61088,True,True
+outputs-local13/pandoc-typst/best-effort-ua1-a11y-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,392642,392642,True,True
+outputs-local13/pandoc-typst/default-common-nofootnotes.pdf,,,0,593862,593862,True,True
+outputs-local13/pandoc-typst/default-feature-arabic.pdf,,,0,57258,57258,True,True
+outputs-local13/pandoc-typst/default-feature-callouts.pdf,,,0,15962,15962,True,True
+outputs-local13/pandoc-typst/default-feature-cjk.pdf,,,0,79247,79247,True,True
+outputs-local13/pandoc-typst/default-feature-devanagari.pdf,,,0,39509,39509,True,True
+outputs-local13/pandoc-typst/default-feature-header-footer.pdf,,,0,20955,20955,True,True
+outputs-local13/pandoc-typst/default-feature-longtable.pdf,,,0,216120,216120,True,True
+outputs-local13/pandoc-typst/default-feature-math.pdf,,,0,49206,49206,True,True
+outputs-local13/pandoc-typst/default-feature-mermaid.pdf,,,0,55225,55225,True,True
+outputs-local13/pandoc-typst/default-feature-toc.pdf,,,0,45897,45897,True,True
+outputs-local13/pandoc-typst/default-full-part1.pdf,,,0,176369,176369,True,True
+outputs-local13/pandoc-typst/default-full-part2.pdf,,,0,278217,278217,True,True
+outputs-local13/pandoc-typst/default-full-part3.pdf,,,0,418029,418029,True,True
+outputs-local13/pandoc-typst/default-full.pdf,,,0,824446,824446,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-common.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,376771,376771,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-arabic.pdf,16. Customer notice in Arabic,16. Customer notice in Arabic,0,35820,35820,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-callouts.pdf,Callouts,Callouts,0,14597,14597,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-cjk.pdf,"17. Customer notices in Chinese, Japanese and Korean","17. Customer notices in Chinese, Japanese and Korean",0,350748,350748,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-devanagari.pdf,18. Customer notice in Hindi,18. Customer notice in Hindi,0,31138,31138,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-header-footer.pdf,Running header and page numbers,Running header and page numbers,0,27516,27516,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-longtable.pdf,"14. Regional fitting log, January to March 2026","14. Regional fitting log, January to March 2026",0,97713,97713,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-math.pdf,Ardleigh Grid formulas,Ardleigh Grid formulas,0,79664,79664,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-mermaid.pdf,Ardleigh Grid diagrams,Ardleigh Grid diagrams,0,288228,288228,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-feature-toc.pdf,Ardleigh Grid procedures,Ardleigh Grid procedures,0,48466,48466,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-full-part1.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,279244,279244,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-full-part2.pdf,"Ardleigh Grid operations handbook, March 2026 (part 2)","Ardleigh Grid operations handbook, March 2026 (part 2)",0,299611,299611,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-full-part3.pdf,"Ardleigh Grid operations handbook, March 2026 (part 3)","Ardleigh Grid operations handbook, March 2026 (part 3)",0,553115,553115,True,True
+outputs-local13/pandoc-weasyprint/best-effort-a11y-full.pdf,"Ardleigh Grid operations handbook, March 2026","Ardleigh Grid operations handbook, March 2026",0,1074156,1074156,True,True
+outputs-local13/pandoc-weasyprint/best-effort-common-nofootnotes.pdf,common-nofootnotes,common-nofootnotes,0,368404,368404,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-arabic.pdf,arabic,arabic,0,35847,35847,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-callouts.pdf,callouts,callouts,0,14599,14599,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-cjk.pdf,cjk,cjk,0,350732,350732,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-devanagari.pdf,devanagari,devanagari,0,31162,31162,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-header-footer.pdf,header-footer,header-footer,0,27511,27511,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-longtable.pdf,longtable,longtable,0,97616,97616,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-math.pdf,math,math,0,79629,79629,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-mermaid.pdf,mermaid,mermaid,0,286748,286748,True,True
+outputs-local13/pandoc-weasyprint/best-effort-feature-toc.pdf,toc,toc,0,48431,48431,True,True
+outputs-local13/pandoc-weasyprint/best-effort-full-part1.pdf,full-part1,full-part1,0,278050,278050,True,True
+outputs-local13/pandoc-weasyprint/best-effort-full-part2.pdf,full-part2,full-part2,0,298532,298532,True,True
+outputs-local13/pandoc-weasyprint/best-effort-full-part3.pdf,full-part3,full-part3,0,553019,553019,True,True
+outputs-local13/pandoc-weasyprint/best-effort-full.pdf,full,full,0,1072226,1072226,True,True
+outputs-local13/pandoc-weasyprint/best-effort-rtl-feature-arabic.pdf,arabic,arabic,0,36001,36001,True,True
+outputs-local13/pandoc-weasyprint/best-effort-rtl-full-part3.pdf,full-part3,full-part3,0,553055,553055,True,True
+outputs-local13/pandoc-weasyprint/best-effort-rtl-full.pdf,full,full,0,1072209,1072209,True,True
+outputs-local13/pandoc-weasyprint/best-effort-static-fonts-feature-arabic.pdf,arabic,arabic,0,34594,34594,True,True
+outputs-local13/pandoc-weasyprint/best-effort-static-fonts-feature-devanagari.pdf,devanagari,devanagari,0,29399,29399,True,True
+outputs-local13/pandoc-weasyprint/best-effort-static-fonts-rtl-feature-arabic.pdf,arabic,arabic,0,34749,34749,True,True
+outputs-local13/pandoc-weasyprint/default-common-nofootnotes.pdf,common-nofootnotes,common-nofootnotes,0,123321,123321,True,True
+outputs-local13/pandoc-weasyprint/default-feature-arabic.pdf,arabic,arabic,0,25553,25553,True,True
+outputs-local13/pandoc-weasyprint/default-feature-callouts.pdf,callouts,callouts,0,9982,9982,True,True
+outputs-local13/pandoc-weasyprint/default-feature-cjk.pdf,cjk,cjk,0,340262,340262,True,True
+outputs-local13/pandoc-weasyprint/default-feature-devanagari.pdf,devanagari,devanagari,0,21750,21750,True,True
+outputs-local13/pandoc-weasyprint/default-feature-header-footer.pdf,header-footer,header-footer,0,12529,12529,True,True
+outputs-local13/pandoc-weasyprint/default-feature-longtable.pdf,longtable,longtable,0,39210,39210,True,True
+outputs-local13/pandoc-weasyprint/default-feature-math.pdf,math,math,0,24309,24309,True,True
+outputs-local13/pandoc-weasyprint/default-feature-mermaid.pdf,mermaid,mermaid,0,42980,42980,True,True
+outputs-local13/pandoc-weasyprint/default-feature-toc.pdf,toc,toc,0,22460,22460,True,True
+outputs-local13/pandoc-weasyprint/default-full-part1.pdf,full-part1,full-part1,0,62813,62813,True,True
+outputs-local13/pandoc-weasyprint/default-full-part2.pdf,full-part2,full-part2,0,83644,83644,True,True
+outputs-local13/pandoc-weasyprint/default-full-part3.pdf,full-part3,full-part3,0,422087,422087,True,True
+outputs-local13/pandoc-weasyprint/default-full.pdf,full,full,0,524205,524205,True,True

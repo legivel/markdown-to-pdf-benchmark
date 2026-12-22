@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-static-fonts-rtl-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    578.6 ms  ±     6.7 ms     567.4 ms  …   597.9 ms
+  Memory       225.4 MiB ±     0.5 MiB    224.9 MiB …   226.5 MiB
+ 

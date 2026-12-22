@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-weasyprint-default-feature-cjk (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    676.5 ms  ±     4.7 ms     667.5 ms  …   682.3 ms
+  Memory       555.1 MiB ±     0.1 MiB    554.8 MiB …   555.4 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-a11y-feature-mermaid (1 run)
+               Value
+  Wall Time    1.080 s
+  Memory       529.5 MiB
+ 

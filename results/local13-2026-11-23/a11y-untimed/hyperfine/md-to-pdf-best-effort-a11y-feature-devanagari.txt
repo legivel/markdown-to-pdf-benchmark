@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-devanagari (1 run)
+               Value
+  Wall Time    1.610 s
+  Memory       287.7 MiB
+ 

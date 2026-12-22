@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-a11y-feature-header-footer (1 run)
+               Value
+  Wall Time    593.7 ms
+  Memory       239.5 MiB
+ 

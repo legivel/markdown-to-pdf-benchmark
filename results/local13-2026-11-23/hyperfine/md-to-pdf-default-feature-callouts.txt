@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-default-feature-callouts (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.591 s   ±   0.010 s      1.575 s   …   1.609 s
+  Memory       221.7 MiB ±     1.0 MiB    220.6 MiB …   223.8 MiB
+ 

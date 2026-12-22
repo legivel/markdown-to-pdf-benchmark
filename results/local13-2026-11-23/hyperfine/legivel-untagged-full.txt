@@ -1,0 +1,5 @@
+Benchmark 1: legivel-untagged-full (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     83.1 ms  ±     0.7 ms      81.6 ms  …    84.5 ms
+  Memory         3.2 MiB ±     0.0 MiB      3.1 MiB …     3.2 MiB
+ 

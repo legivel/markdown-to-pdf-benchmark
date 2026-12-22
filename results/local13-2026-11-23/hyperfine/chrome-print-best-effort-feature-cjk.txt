@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-feature-cjk (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    602.4 ms  ±     8.8 ms     592.5 ms  …   616.6 ms
+  Memory       403.6 MiB ±     0.8 MiB    403.0 MiB …   406.2 MiB
+ 

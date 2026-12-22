@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-default-feature-callouts (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    130.7 ms  ±     5.8 ms     119.5 ms  …   137.0 ms
+  Memory       108.6 MiB ±     0.0 MiB    108.6 MiB …   108.7 MiB
+ 

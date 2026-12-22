@@ -1,0 +1,22 @@
+WARNING: Ignored `text-rendering:auto` at 1:1440169, unknown property.
+WARNING: Ignored `clip-path:inset(50%)` at 1:1440368, unknown property.
+WARNING: Ignored `width:-webkit-min-content` at 1:1440558, invalid value.
+WARNING: Ignored `width:-moz-min-content` at 1:1440584, invalid value.
+WARNING: Ignored `width:min-content` at 1:1440607, invalid value.
+WARNING: Ignored `fill:currentColor` at 1:1457269, unknown property.
+WARNING: Ignored `stroke:currentColor` at 1:1457287, unknown property.
+WARNING: Ignored `stroke:none` at 1:1457381, unknown property.
+WARNING: Ignored `fill-rule:nonzero` at 1:1457404, unknown property.
+WARNING: Ignored `fill-opacity:1` at 1:1457422, unknown property.
+WARNING: Ignored `stroke-width:1` at 1:1457437, unknown property.
+WARNING: Ignored `stroke-linecap:butt` at 1:1457452, unknown property.
+WARNING: Ignored `stroke-linejoin:miter` at 1:1457472, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:1457494, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:1457514, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:1457536, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:1457556, unknown property.
+Benchmark 1: pandoc-weasyprint-best-effort-a11y-feature-mermaid (1 run)
+               Value
+  Wall Time    4.713 s
+  Memory       357.6 MiB
+ 

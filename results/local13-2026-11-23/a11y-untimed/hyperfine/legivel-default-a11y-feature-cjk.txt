@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-a11y-feature-cjk (1 run)
+               Value
+  Wall Time     21.7 ms
+  Memory         2.9 MiB
+ 

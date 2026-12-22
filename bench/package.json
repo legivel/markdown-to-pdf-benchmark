@@ -1,0 +1,23 @@
+{
+  "name": "markdown-to-pdf-benchmark",
+  "private": true,
+  "type": "module",
+  "description": "Markdown to PDF benchmark: the scripts that run each tool",
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0",
+    "katex": "0.19.1",
+    "markdown-it": "15.0.3",
+    "markdown-it-footnote": "4.0.0",
+    "markdown-it-github-alerts": "1.0.1",
+    "markdown-it-task-lists": "2.1.1",
+    "markdown-it-texmath": "1.0.0",
+    "md-to-pdf": "5.2.5",
+    "mermaid": "12.3.0",
+    "mermaid-filter": "1.4.7",
+    "puppeteer": "25.16.0"
+  },
+  "allowScripts": {
+    "puppeteer@19.11.1": true,
+    "puppeteer@25.16.0": true
+  }
+}

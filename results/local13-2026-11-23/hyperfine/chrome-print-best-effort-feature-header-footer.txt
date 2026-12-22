@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    578.2 ms  ±     3.7 ms     569.7 ms  …   582.8 ms
+  Memory       240.0 MiB ±     0.5 MiB    239.5 MiB …   240.7 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: legivel-cache-fresh-nonce-full-part2 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     27.0 ms  ±     0.5 ms      26.4 ms  …    28.0 ms
+  Memory         3.0 MiB ±     0.0 MiB      3.0 MiB …     3.0 MiB
+ 

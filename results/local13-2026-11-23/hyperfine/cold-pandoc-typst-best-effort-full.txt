@@ -1,0 +1,5 @@
+Benchmark 1: cold-pandoc-typst-best-effort-full (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    3.909 s   ±   0.009 s      3.891 s   …   3.922 s
+  Memory       574.3 MiB ±     0.2 MiB    574.1 MiB …   574.8 MiB
+ 

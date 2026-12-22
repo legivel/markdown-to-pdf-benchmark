@@ -1,0 +1,6 @@
+/* Page setup of METHOD.md for HTML routes (Pandoc + WeasyPrint, md-to-pdf): A4, 20 mm, 11 pt,
+   the Noto set installed system-wide (/Library/Fonts), body margin 0 (the browser default is 8 px). */
+@page { size: A4; margin: 20mm; }
+html, body { margin: 0; padding: 0; max-width: none; }
+body { font-family: "Noto Serif", "Noto Naskh Arabic", "Noto Sans CJK SC", "Noto Sans Devanagari"; font-size: 11pt; }
+code, pre { font-family: "Noto Sans Mono", "Noto Sans CJK SC", monospace; }

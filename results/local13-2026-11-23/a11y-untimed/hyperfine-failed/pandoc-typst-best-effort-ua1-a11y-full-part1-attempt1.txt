@@ -1,0 +1,65 @@
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:183:64
+    │
+183 │ Every statement is priced the same way. For a supply with units $u$ at
+    │                                                                 ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:184:10
+    │
+184 │ unit rate $r$, a standing charge $s$ for each of $d$ days and tax at
+    │           ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:184:33
+    │
+184 │ unit rate $r$, a standing charge $s$ for each of $d$ days and tax at
+    │                                  ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:184:49
+    │
+184 │ unit rate $r$, a standing charge $s$ for each of $d$ days and tax at
+    │                                                  ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:185:5
+    │
+185 │ rate $t$, the charge for the period is
+    │      ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:187:0
+    │
+187 │ $ C =\(1 + t\)(u dot.op r + d dot.op s) $
+    │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34800-0.typ:431:0
+    │
+431 │ $ frac(128 times 1.02264 times 39.4, 3.6) = 1432.6 $
+    │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+Error producing PDF.
+
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-full-part1 (1 run)
+               Value
+  Wall Time    2.011 s
+  Memory       358.8 MiB
+ 
+  Warning: Ignoring non-zero exit code.
+ 

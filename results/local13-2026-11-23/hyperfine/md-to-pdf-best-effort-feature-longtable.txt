@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-feature-longtable (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.623 s   ±   0.008 s      1.613 s   …   1.632 s
+  Memory       303.2 MiB ±     3.7 MiB    298.2 MiB …   307.1 MiB
+ 

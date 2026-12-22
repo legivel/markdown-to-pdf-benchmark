@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-feature-mermaid (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    3.445 s   ±   0.007 s      3.431 s   …   3.455 s
+  Memory       196.1 MiB ±     0.4 MiB    194.9 MiB …   196.6 MiB
+ 

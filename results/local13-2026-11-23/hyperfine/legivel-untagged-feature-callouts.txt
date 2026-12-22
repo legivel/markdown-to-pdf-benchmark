@@ -1,0 +1,5 @@
+Benchmark 1: legivel-untagged-feature-callouts (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     11.3 ms  ±     0.5 ms      10.7 ms  …    12.5 ms
+  Memory         2.8 MiB ±     0.0 MiB      2.8 MiB …     2.8 MiB
+ 

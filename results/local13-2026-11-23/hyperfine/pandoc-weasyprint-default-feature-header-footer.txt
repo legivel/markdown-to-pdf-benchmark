@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-weasyprint-default-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    596.9 ms  ±     3.5 ms     590.9 ms  …   605.6 ms
+  Memory       108.6 MiB ±     0.0 MiB    108.6 MiB …   108.6 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.618 s   ±   0.007 s      1.610 s   …   1.631 s
+  Memory       285.4 MiB ±     0.6 MiB    284.8 MiB …   286.7 MiB
+ 

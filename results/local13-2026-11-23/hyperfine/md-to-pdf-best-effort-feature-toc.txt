@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-feature-toc (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.610 s   ±   0.008 s      1.594 s   …   1.618 s
+  Memory       303.5 MiB ±     0.8 MiB    301.9 MiB …   305.3 MiB
+ 

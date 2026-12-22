@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-feature-header-footer (1 run)
+               Value
+  Wall Time    219.4 ms
+  Memory       110.9 MiB
+ 

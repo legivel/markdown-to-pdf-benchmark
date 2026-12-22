@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-mermaid (1 run)
+               Value
+  Wall Time    2.855 s
+  Memory       545.3 MiB
+ 

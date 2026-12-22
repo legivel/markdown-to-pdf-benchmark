@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-feature-devanagari (1 run)
+               Value
+  Wall Time    251.0 ms
+  Memory       259.9 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-default-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    187.5 ms  ±     4.3 ms     177.6 ms  …   192.0 ms
+  Memory       259.4 MiB ±     0.0 MiB    259.3 MiB …   259.5 MiB
+ 

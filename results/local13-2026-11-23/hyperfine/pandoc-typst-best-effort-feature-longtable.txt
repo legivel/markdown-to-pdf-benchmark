@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-feature-longtable (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    315.4 ms  ±     5.1 ms     306.7 ms  …   326.4 ms
+  Memory       117.9 MiB ±     0.0 MiB    117.8 MiB …   118.0 MiB
+ 

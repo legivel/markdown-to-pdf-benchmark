@@ -1,0 +1,5 @@
+Benchmark 1: legivel-untagged-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     13.0 ms  ±     0.4 ms      12.2 ms  …    13.8 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.9 MiB …     2.9 MiB
+ 

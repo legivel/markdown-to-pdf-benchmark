@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-warm-browser-full-part3 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    171.5 ms  ±     3.5 ms     165.9 ms  …   178.0 ms
+  Memory         3.0 MiB ±     0.0 MiB      3.0 MiB …     3.0 MiB
+ 

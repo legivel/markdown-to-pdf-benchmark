@@ -1,0 +1,19 @@
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+        2.28 real         2.18 user         0.08 sys
+           867237888  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               66966  page reclaims
+                  55  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                   1  voluntary context switches
+                 622  involuntary context switches
+            10608012  instructions retired
+             3819365  cycles elapsed
+             1114352  peak memory footprint

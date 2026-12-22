@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-rtl-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     10.5 ms  ±     0.4 ms      10.0 ms  …    11.2 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.8 MiB …     2.9 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-header-footer (1 run)
+               Value
+  Wall Time    1.630 s
+  Memory       285.3 MiB
+ 

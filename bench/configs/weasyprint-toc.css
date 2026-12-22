@@ -1,0 +1,3 @@
+/* Pandoc + WeasyPrint best-effort: page numbers in Pandoc's --toc list with WeasyPrint's documented CSS
+   (WeasyPrint docs, "Table of contents": target-counter() and leader()). */
+#TOC a::after { content: leader(".") target-counter(attr(href), page); }

@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-weasyprint-default-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    621.6 ms  ±     2.5 ms     615.5 ms  …   625.7 ms
+  Memory       108.6 MiB ±     0.0 MiB    108.5 MiB …   108.6 MiB
+ 

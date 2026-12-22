@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-a11y-feature-header-footer (1 run)
+               Value
+  Wall Time     21.6 ms
+  Memory         2.9 MiB
+ 

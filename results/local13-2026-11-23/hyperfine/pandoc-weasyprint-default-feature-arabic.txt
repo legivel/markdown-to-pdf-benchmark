@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-weasyprint-default-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    623.9 ms  ±     3.4 ms     619.0 ms  …   630.1 ms
+  Memory       108.6 MiB ±     0.0 MiB    108.6 MiB …   108.6 MiB
+ 

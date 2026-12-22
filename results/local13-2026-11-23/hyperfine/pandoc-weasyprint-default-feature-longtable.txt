@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-weasyprint-default-feature-longtable (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.047 s   ±   0.004 s      1.038 s   …   1.056 s
+  Memory       133.2 MiB ±     0.2 MiB    132.9 MiB …   133.5 MiB
+ 

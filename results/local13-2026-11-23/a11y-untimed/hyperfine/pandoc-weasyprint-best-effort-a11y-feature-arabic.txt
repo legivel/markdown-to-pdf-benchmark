@@ -1,0 +1,22 @@
+WARNING: Ignored `text-rendering:auto` at 1:5196, unknown property.
+WARNING: Ignored `clip-path:inset(50%)` at 1:5395, unknown property.
+WARNING: Ignored `width:-webkit-min-content` at 1:5585, invalid value.
+WARNING: Ignored `width:-moz-min-content` at 1:5611, invalid value.
+WARNING: Ignored `width:min-content` at 1:5634, invalid value.
+WARNING: Ignored `fill:currentColor` at 1:22296, unknown property.
+WARNING: Ignored `stroke:currentColor` at 1:22314, unknown property.
+WARNING: Ignored `stroke:none` at 1:22408, unknown property.
+WARNING: Ignored `fill-rule:nonzero` at 1:22431, unknown property.
+WARNING: Ignored `fill-opacity:1` at 1:22449, unknown property.
+WARNING: Ignored `stroke-width:1` at 1:22464, unknown property.
+WARNING: Ignored `stroke-linecap:butt` at 1:22479, unknown property.
+WARNING: Ignored `stroke-linejoin:miter` at 1:22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property.
+Benchmark 1: pandoc-weasyprint-best-effort-a11y-feature-arabic (1 run)
+               Value
+  Wall Time    995.3 ms
+  Memory       327.8 MiB
+ 

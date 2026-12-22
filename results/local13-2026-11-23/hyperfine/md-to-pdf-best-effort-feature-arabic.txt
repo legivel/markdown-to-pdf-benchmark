@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.609 s   ±   0.008 s      1.596 s   …   1.617 s
+  Memory       294.2 MiB ±     3.0 MiB    286.9 MiB …   296.4 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    492.0 ms  ±     5.9 ms     481.0 ms  …   499.6 ms
+  Memory       222.6 MiB ±     0.9 MiB    221.9 MiB …   225.0 MiB
+ 

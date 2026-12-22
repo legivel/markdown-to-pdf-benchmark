@@ -1,0 +1,14 @@
+a11y-full-part2,HTTP/1.1 200 OK|a11y-full-part2,x-legivel-standards: PDF/UA-2|
+a11y-full-part1,HTTP/1.1 200 OK|a11y-full-part1,x-legivel-standards: PDF/UA-2|a11y-full-part1,x-legivel-warnings: mathml_enabled|
+a11y-full,HTTP/1.1 200 OK|a11y-full,x-legivel-standards: PDF/UA-2|a11y-full,x-legivel-warnings: mathml_enabled|
+a11y-feature-header-footer,HTTP/1.1 200 OK|a11y-feature-header-footer,x-legivel-standards: PDF/UA-2|
+a11y-feature-longtable,HTTP/1.1 200 OK|a11y-feature-longtable,x-legivel-standards: PDF/UA-2|
+a11y-common,HTTP/1.1 200 OK|a11y-common,x-legivel-standards: PDF/UA-2|
+a11y-feature-devanagari,HTTP/1.1 200 OK|a11y-feature-devanagari,x-legivel-standards: PDF/UA-2|
+a11y-full-part3,HTTP/1.1 200 OK|a11y-full-part3,x-legivel-standards: PDF/UA-2|a11y-full-part3,x-legivel-warnings: mathml_enabled|
+a11y-feature-math,HTTP/1.1 200 OK|a11y-feature-math,x-legivel-standards: PDF/UA-2|a11y-feature-math,x-legivel-warnings: mathml_enabled|
+a11y-feature-arabic,HTTP/1.1 200 OK|a11y-feature-arabic,x-legivel-standards: PDF/UA-2|
+a11y-feature-mermaid,HTTP/1.1 200 OK|a11y-feature-mermaid,x-legivel-standards: PDF/UA-2|
+a11y-feature-toc,HTTP/1.1 200 OK|a11y-feature-toc,x-legivel-standards: PDF/UA-2|
+a11y-feature-cjk,HTTP/1.1 200 OK|a11y-feature-cjk,x-legivel-standards: PDF/UA-2|
+a11y-feature-callouts,HTTP/1.1 200 OK|a11y-feature-callouts,x-legivel-standards: PDF/UA-2|

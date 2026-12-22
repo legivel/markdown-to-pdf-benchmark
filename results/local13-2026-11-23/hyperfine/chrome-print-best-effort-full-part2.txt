@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-full-part2 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    913.4 ms  ±     5.2 ms     899.1 ms  …   928.5 ms
+  Memory       636.7 MiB ±     0.7 MiB    635.6 MiB …   637.8 MiB
+ 

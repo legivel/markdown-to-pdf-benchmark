@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-feature-arabic (1 run)
+               Value
+  Wall Time    196.3 ms
+  Memory       109.8 MiB
+ 

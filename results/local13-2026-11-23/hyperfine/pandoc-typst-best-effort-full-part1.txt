@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-full-part1 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    2.033 s   ±   0.006 s      2.026 s   …   2.048 s
+  Memory       359.0 MiB ±     0.1 MiB    358.9 MiB …   359.2 MiB
+ 

@@ -1,0 +1,17 @@
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+Benchmark 1: cold-pandoc-weasyprint-default-full (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    2.561 s   ±   0.028 s      2.550 s   …   2.640 s
+  Memory       841.1 MiB ±     0.4 MiB    840.8 MiB …   842.1 MiB
+ 
+  Warning: The first benchmarking run for this command was significantly slower than the rest (2.640 s). This could be caused by (filesystem) caches that were not filled until after the first run. You are already using the '--prepare' option which can be used to clear caches. If you did not use a cache-clearing command with '--prepare', you can either try that or consider using the '--warmup' option to fill those caches before the actual benchmark.
+ 

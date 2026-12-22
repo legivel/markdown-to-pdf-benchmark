@@ -1,0 +1,5 @@
+Benchmark 1: cold-chrome-print-best-effort-full (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.306 s   ±   0.012 s      1.290 s   …   1.331 s
+  Memory       872.5 MiB ±     5.7 MiB    868.0 MiB …   881.0 MiB
+ 

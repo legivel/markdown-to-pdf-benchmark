@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-static-fonts-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.595 s   ±   0.006 s      1.580 s   …   1.602 s
+  Memory       308.5 MiB ±     4.0 MiB    298.5 MiB …   312.2 MiB
+ 

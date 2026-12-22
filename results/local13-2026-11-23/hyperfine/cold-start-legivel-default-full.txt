@@ -1,0 +1,5 @@
+Benchmark 1: cold-start-legivel-default-full (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    235.7 ms  ±     4.1 ms     229.4 ms  …   240.8 ms
+  Memory         3.2 MiB ±     0.0 MiB      3.2 MiB …     3.2 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-static-fonts-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    223.4 ms  ±     5.4 ms     213.4 ms  …   236.2 ms
+  Memory       249.6 MiB ±     0.1 MiB    249.5 MiB …   249.7 MiB
+ 

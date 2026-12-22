@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-arabic (1 run)
+               Value
+  Wall Time    1.602 s
+  Memory       295.3 MiB
+ 

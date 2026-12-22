@@ -1,0 +1,39 @@
+{
+ "chrome-print/default-concurrent": {
+  "start_stop_cpu_s_median": 0.65,
+  "start_stop_cpu_s": [
+   0.65,
+   0.66,
+   0.65
+  ],
+  "idle_tree_rss_mb_median": 662.4
+ },
+ "chrome-print/best-effort-concurrent": {
+  "start_stop_cpu_s_median": 0.66,
+  "start_stop_cpu_s": [
+   0.66,
+   0.71,
+   0.65
+  ],
+  "idle_tree_rss_mb_median": 663.9
+ },
+ "chrome-print/best-effort-warm-page": {
+  "start_stop_cpu_s_median": 0.97,
+  "start_stop_cpu_s": [
+   0.98,
+   0.97,
+   0.94
+  ],
+  "idle_tree_rss_mb_median": 948.4
+ },
+ "legivel/default": {
+  "peak_tree_rss_mb": 261.7,
+  "peak_single_rss_mb": 261.7,
+  "peak_processes": 1,
+  "samples": 113,
+  "interval_s": 0.05,
+  "tree_cpu_s_last_seen": 26.31,
+  "processes_seen": 1,
+  "idle_cpu_s_per_10s": 0.0
+ }
+}

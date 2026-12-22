@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-callouts (1 run)
+               Value
+  Wall Time    1.609 s
+  Memory       285.8 MiB
+ 

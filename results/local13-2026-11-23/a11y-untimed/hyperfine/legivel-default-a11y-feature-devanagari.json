@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "metadata": {
+    "hyperfine_version": "2.0.0",
+    "start_time": "2026-11-23T18:10:02Z",
+    "platform": {
+      "os": "Darwin",
+      "architecture": "arm64"
+    }
+  },
+  "primary_metric": "time_wall_clock",
+  "results": [
+    {
+      "command": "timeout 300 curl -sS --fail --max-time 300 -o outputs-local13/legivel/default-a11y-feature-devanagari.pdf -D <tmp>/headers.txt -H @<tmp>/auth-header -H 'Content-Type: application/json' --data-binary @<tmp>/body.json http://127.0.0.1:8085/v1/render",
+      "name": "legivel-default-a11y-feature-devanagari",
+      "measurements": [
+        {
+          "time_wall_clock": {
+            "value": 0.015061458000000002,
+            "unit": "second"
+          },
+          "time_cpu": {
+            "value": 0.004376,
+            "unit": "second"
+          },
+          "time_user": {
+            "value": 0.00198,
+            "unit": "second"
+          },
+          "time_system": {
+            "value": 0.0023959999999999997,
+            "unit": "second"
+          },
+          "memory_peak_resident": {
+            "value": 3031040.0,
+            "unit": "byte"
+          },
+          "cpu_cycles": {
+            "value": 3742074
+          },
+          "instructions": {
+            "value": 8722089
+          },
+          "exit_code": 0
+        }
+      ],
+      "summary": {
+        "cpu_cycles": {
+          "count": 1,
+          "mean": 3742074.0,
+          "stddev": null,
+          "median": 3742074.0,
+          "min": 3742074.0,
+          "max": 3742074.0
+        },
+        "instructions": {
+          "count": 1,
+          "mean": 8722089.0,
+          "stddev": null,
+          "median": 8722089.0,
+          "min": 8722089.0,
+          "max": 8722089.0
+        },
+        "memory_peak_resident": {
+          "unit": "byte",
+          "count": 1,
+          "mean": 3031040.0,
+          "stddev": null,
+          "median": 3031040.0,
+          "min": 3031040.0,
+          "max": 3031040.0
+        },
+        "time_cpu": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.004376,
+          "stddev": null,
+          "median": 0.004376,
+          "min": 0.004376,
+          "max": 0.004376
+        },
+        "time_system": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.0023959999999999997,
+          "stddev": null,
+          "median": 0.0023959999999999997,
+          "min": 0.0023959999999999997,
+          "max": 0.0023959999999999997
+        },
+        "time_user": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.00198,
+          "stddev": null,
+          "median": 0.00198,
+          "min": 0.00198,
+          "max": 0.00198
+        },
+        "time_wall_clock": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.015061458000000002,
+          "stddev": null,
+          "median": 0.015061458000000002,
+          "min": 0.015061458000000002,
+          "max": 0.015061458000000002
+        }
+      }
+    }
+  ]
+}

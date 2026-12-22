@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    571.8 ms  ±     8.3 ms     554.5 ms  …   582.7 ms
+  Memory       236.9 MiB ±     0.6 MiB    236.3 MiB …   238.4 MiB
+ 

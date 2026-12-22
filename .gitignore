@@ -1,0 +1,9 @@
+node_modules
+.venv
+.build
+__pycache__/
+.DS_Store
+bench/fonts-typst-sys/
+bench/configs/fonts-static.conf
+mermaid-filter.err
+/outputs-local13

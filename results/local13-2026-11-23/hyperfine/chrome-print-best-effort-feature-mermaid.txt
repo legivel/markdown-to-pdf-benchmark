@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-feature-mermaid (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.065 s   ±   0.005 s      1.060 s   …   1.079 s
+  Memory       527.8 MiB ±     0.5 MiB    527.2 MiB …   528.8 MiB
+ 

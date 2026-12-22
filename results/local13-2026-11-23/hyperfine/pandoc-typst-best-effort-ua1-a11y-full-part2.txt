@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-full-part2 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.970 s   ±   0.005 s      1.956 s   …   1.978 s
+  Memory       409.5 MiB ±     0.2 MiB    409.3 MiB …   410.0 MiB
+ 

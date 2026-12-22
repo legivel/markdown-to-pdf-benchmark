@@ -1,0 +1,345 @@
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:183:64
+    │
+183 │ Every statement is priced the same way. For a supply with units $u$ at
+    │                                                                 ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:184:10
+    │
+184 │ unit rate $r$, a standing charge $s$ for each of $d$ days and tax at
+    │           ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:184:33
+    │
+184 │ unit rate $r$, a standing charge $s$ for each of $d$ days and tax at
+    │                                  ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:184:49
+    │
+184 │ unit rate $r$, a standing charge $s$ for each of $d$ days and tax at
+    │                                                  ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:185:5
+    │
+185 │ rate $t$, the charge for the period is
+    │      ^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:187:0
+    │
+187 │ $ C =\(1 + t\)(u dot.op r + d dot.op s) $
+    │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+    ┌─ toPdfViaTempFile34220-0.typ:431:0
+    │
+431 │ $ frac(128 times 1.02264 times 39.4, 3.6) = 1432.6 $
+    │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    │
+    = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2195:30
+     │
+2195 │ A gas reading in cubic metres $V$ becomes kilowatt hours with the volume
+     │                               ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2196:18
+     │
+2196 │ correction factor $k = 1.02264$ and the calorific value $upright(C V)$
+     │                   ^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2196:56
+     │
+2196 │ correction factor $k = 1.02264$ and the calorific value $upright(C V)$
+     │                                                         ^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2199:0
+     │
+2199 │ $ E_(upright(g a s)) = frac(V dot.op k dot.op upright(C V), 3.6) $
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2203:16
+     │
+2203 │ For each supply $j$ with units $u_j$, unit rate $r_j$ and standing
+     │                 ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2203:31
+     │
+2203 │ For each supply $j$ with units $u_j$, unit rate $r_j$ and standing
+     │                                ^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2203:48
+     │
+2203 │ For each supply $j$ with units $u_j$, unit rate $r_j$ and standing
+     │                                                 ^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2204:7
+     │
+2204 │ charge $s_j$ over $d$ days, the charges before and after tax at rate $t$
+     │        ^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2204:18
+     │
+2204 │ charge $s_j$ over $d$ days, the charges before and after tax at rate $t$
+     │                   ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2204:69
+     │
+2204 │ charge $s_j$ over $d$ days, the charges before and after tax at rate $t$
+     │                                                                      ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2207:0
+     │
+2207 │ $ C_(upright(n e t)) = sum_(j = 1)^2 (u_j r_j + d thin s_j)\,#h(2em) C =\(1 + t\)thin C_(upright(n e t)) $
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2212:52
+     │
+2212 │ profile of the property. With an annual consumption $A$ and the share
+     │                                                     ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2213:0
+     │
+2213 │ $p_m$ of the year that falls in month $m$, the estimate is
+     │ ^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2213:38
+     │
+2213 │ $p_m$ of the year that falls in month $m$, the estimate is
+     │                                       ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2214:0
+     │
+2214 │ $hat(u)_m = A dot.op p_m$, where $sum_(m = 1)^12 p_m = 1$.
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2214:33
+     │
+2214 │ $hat(u)_m = A dot.op p_m$, where $sum_(m = 1)^12 p_m = 1$.
+     │                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2218:27
+     │
+2218 │ The remote read share over $n$ scheduled reads with $x$ remote is
+     │                            ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2218:52
+     │
+2218 │ The remote read share over $n$ scheduled reads with $x$ remote is
+     │                                                     ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2219:0
+     │
+2219 │ $hat(p) = x\/n$. Its 95 per cent interval, used in the board report, is
+     │ ^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2221:0
+     │
+2221 │ $ hat(p) plus.minus 1.96 sqrt(frac(hat(p) thin\(1 - hat(p)\), n)) $
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2223:11
+     │
+2223 │ For March, $n = 1\,421\,000$ and $hat(p) = 0.984$, so the interval is
+     │            ^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2223:33
+     │
+2223 │ For March, $n = 1\,421\,000$ and $hat(p) = 0.984$, so the interval is
+     │                                  ^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2224:6
+     │
+2224 │ about $plus.minus 0.0002$.
+     │       ^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2228:15
+     │
+2228 │ With a balance $b$ in pounds and its age $a$ in days, the switch
+     │                ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2228:41
+     │
+2228 │ With a balance $b$ in pounds and its age $a$ in days, the switch
+     │                                          ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2231:0
+     │
+2231 │ $ upright(o b j e c t)\(b\,a\)= cases(delim: "{", 1 & b > 500 upright(" and ") a > 28, 0 & upright("otherwise")) $
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2235:5
+     │
+2235 │ With $N$ meters left to fit and $T$ months left, the monthly rate the
+     │      ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2235:32
+     │
+2235 │ With $N$ meters left to fit and $T$ months left, the monthly rate the
+     │                                 ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2236:14
+     │
+2236 │ plan needs is $N\/T$. For domestic meters on 31 March 2026,
+     │               ^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2237:0
+     │
+2237 │ $N = 441\,000$ and $T = 21$, so the plan needs $21\,000$ a month. The
+     │ ^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2237:19
+     │
+2237 │ $N = 441\,000$ and $T = 21$, so the plan needs $21\,000$ a month. The
+     │                    ^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2237:47
+     │
+2237 │ $N = 441\,000$ and $T = 21$, so the plan needs $21\,000$ a month. The
+     │                                                ^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2238:27
+     │
+2238 │ headroom of the March rate $R$ is
+     │                            ^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2240:0
+     │
+2240 │ $ h = frac(R - N\/T, N\/T) = frac(23\,100 - 21\,000, 21\,000) = 0.10 $
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+error: PDF/UA-1 error: missing alt text
+     ┌─ toPdfViaTempFile34220-0.typ:2247:0
+     │
+2247 │ $ w = vec(w_1, w_2, w_3) = 1 / 441 vec(162, 151, 128)\,#h(2em) sum_(i = 1)^3 w_i = 1 $
+     │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     │
+     = hint: make sure your images and equations have alt text
+
+Error producing PDF.
+
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-full (1 run)
+               Value
+  Wall Time    3.852 s
+  Memory       574.2 MiB
+ 
+  Warning: Ignoring non-zero exit code.
+ 

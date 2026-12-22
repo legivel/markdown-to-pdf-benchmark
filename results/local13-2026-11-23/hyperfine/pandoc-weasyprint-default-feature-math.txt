@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-weasyprint-default-feature-math (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    690.9 ms  ±     3.5 ms     685.1 ms  …   696.8 ms
+  Memory       373.8 MiB ±     0.1 MiB    373.5 MiB …   374.0 MiB
+ 

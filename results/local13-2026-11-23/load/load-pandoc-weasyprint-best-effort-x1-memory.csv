@@ -1,0 +1,41 @@
+i,worker,start,end,latency_s,rc,client_cpu_s,stderr_tail
+0,0,785563.905666666,785566.511244875,2.6055782090406865,0,2.624024,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+1,0,785566.511348791,785569.121158416,2.609809625078924,0,2.624791,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+2,0,785569.121240958,785571.73691325,2.6156722919549793,0,2.628756,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+3,0,785571.736991666,785574.356287916,2.619296249933541,0,2.63708,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+4,0,785574.356387458,785576.970931666,2.6145442079287022,0,2.630107,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+5,0,785576.971021416,785579.588100083,2.6170786670409143,0,2.630641,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+6,0,785579.588190208,785582.198866,2.6106757920933887,0,2.628243,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."
+7,0,785582.198951875,785584.81971075,2.6207588750403374,0,2.6311799999999996,"22499, unknown property.
+WARNING: Ignored `stroke-miterlimit:4` at 1:22521, unknown property.
+WARNING: Ignored `stroke-dasharray:none` at 1:22541, unknown property.
+WARNING: Ignored `stroke-dashoffset:0` at 1:22563, unknown property.
+WARNING: Ignored `stroke-opacity:1` at 1:22583, unknown property."

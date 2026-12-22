@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-feature-cjk (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.633 s   ±   0.009 s      1.614 s   …   1.648 s
+  Memory       456.0 MiB ±     0.8 MiB    455.5 MiB …   459.2 MiB
+ 

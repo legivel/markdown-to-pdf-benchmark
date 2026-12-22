@@ -1,0 +1,5 @@
+Benchmark 1: cold-md-to-pdf-best-effort-full (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    2.872 s   ±   0.009 s      2.858 s   …   2.885 s
+  Memory       891.6 MiB ±     2.3 MiB    885.9 MiB …   894.1 MiB
+ 

@@ -1,0 +1,7 @@
+Benchmark 1: cold-chrome-print-default-full (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    669.2 ms  ±    27.5 ms     643.5 ms  …   743.0 ms
+  Memory       469.1 MiB ±     0.8 MiB    468.4 MiB …   470.7 MiB
+ 
+  Warning: The first benchmarking run for this command was significantly slower than the rest (743.0 ms). This could be caused by (filesystem) caches that were not filled until after the first run. You are already using the '--prepare' option which can be used to clear caches. If you did not use a cache-clearing command with '--prepare', you can either try that or consider using the '--warmup' option to fill those caches before the actual benchmark.
+ 

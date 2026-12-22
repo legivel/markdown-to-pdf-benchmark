@@ -1,0 +1,31 @@
+node:events:505
+    throw er; // Unhandled 'error' event
+    ^
+
+Error: listen EADDRINUSE: address already in use :::58893
+    at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+    at listenInCluster (node:net:2499:12)
+    at Server.listen (node:net:2624:7)
+    at <repo>/bench/node_modules/md-to-pdf/dist/lib/serve-dir.js:16:12
+    at new Promise (<anonymous>)
+    at serveDirectory (<repo>/bench/node_modules/md-to-pdf/dist/lib/serve-dir.js:14:53)
+    at main (<repo>/bench/node_modules/md-to-pdf/dist/cli.js:101:57)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:2478:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 58893
+}
+
+Node.js v26.13.0
+Benchmark 1: md-to-pdf-default-feature-callouts (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.521 s   ±   0.318 s      0.170 s   …   1.602 s
+  Memory       215.0 MiB ±    29.1 MiB     91.2 MiB …   223.6 MiB
+ 
+  Warning: Ignoring non-zero exit code.
+ 

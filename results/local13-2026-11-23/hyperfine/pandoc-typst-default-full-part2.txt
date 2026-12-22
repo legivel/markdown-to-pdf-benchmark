@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-default-full-part2 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    335.4 ms  ±     5.2 ms     326.1 ms  …   344.8 ms
+  Memory       396.0 MiB ±     0.1 MiB    395.8 MiB …   396.3 MiB
+ 

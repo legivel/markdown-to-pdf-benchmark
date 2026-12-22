@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-a11y-feature-arabic (1 run)
+               Value
+  Wall Time    591.0 ms
+  Memory       236.4 MiB
+ 

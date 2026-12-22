@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-a11y-feature-arabic (1 run)
+               Value
+  Wall Time     22.8 ms
+  Memory         2.9 MiB
+ 

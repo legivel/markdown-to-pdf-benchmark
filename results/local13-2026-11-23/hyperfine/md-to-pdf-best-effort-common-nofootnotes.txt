@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-common-nofootnotes (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.688 s   ±   0.009 s      1.675 s   …   1.702 s
+  Memory       384.8 MiB ±     0.6 MiB    383.4 MiB …   386.1 MiB
+ 

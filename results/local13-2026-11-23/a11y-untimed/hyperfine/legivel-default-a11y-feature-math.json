@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "metadata": {
+    "hyperfine_version": "2.0.0",
+    "start_time": "2026-11-23T18:10:06Z",
+    "platform": {
+      "os": "Darwin",
+      "architecture": "arm64"
+    }
+  },
+  "primary_metric": "time_wall_clock",
+  "results": [
+    {
+      "command": "timeout 300 curl -sS --fail --max-time 300 -o outputs-local13/legivel/default-a11y-feature-math.pdf -D <tmp>/headers.txt -H @<tmp>/auth-header -H 'Content-Type: application/json' --data-binary @<tmp>/body.json http://127.0.0.1:8085/v1/render",
+      "name": "legivel-default-a11y-feature-math",
+      "measurements": [
+        {
+          "time_wall_clock": {
+            "value": 0.019079875,
+            "unit": "second"
+          },
+          "time_cpu": {
+            "value": 0.004312,
+            "unit": "second"
+          },
+          "time_user": {
+            "value": 0.0019529999999999999,
+            "unit": "second"
+          },
+          "time_system": {
+            "value": 0.002359,
+            "unit": "second"
+          },
+          "memory_peak_resident": {
+            "value": 2981888.0,
+            "unit": "byte"
+          },
+          "cpu_cycles": {
+            "value": 3616952
+          },
+          "instructions": {
+            "value": 8598842
+          },
+          "exit_code": 0
+        }
+      ],
+      "summary": {
+        "cpu_cycles": {
+          "count": 1,
+          "mean": 3616952.0,
+          "stddev": null,
+          "median": 3616952.0,
+          "min": 3616952.0,
+          "max": 3616952.0
+        },
+        "instructions": {
+          "count": 1,
+          "mean": 8598842.0,
+          "stddev": null,
+          "median": 8598842.0,
+          "min": 8598842.0,
+          "max": 8598842.0
+        },
+        "memory_peak_resident": {
+          "unit": "byte",
+          "count": 1,
+          "mean": 2981888.0,
+          "stddev": null,
+          "median": 2981888.0,
+          "min": 2981888.0,
+          "max": 2981888.0
+        },
+        "time_cpu": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.004312,
+          "stddev": null,
+          "median": 0.004312,
+          "min": 0.004312,
+          "max": 0.004312
+        },
+        "time_system": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.002359,
+          "stddev": null,
+          "median": 0.002359,
+          "min": 0.002359,
+          "max": 0.002359
+        },
+        "time_user": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.0019529999999999999,
+          "stddev": null,
+          "median": 0.0019529999999999999,
+          "min": 0.0019529999999999999,
+          "max": 0.0019529999999999999
+        },
+        "time_wall_clock": {
+          "unit": "second",
+          "count": 1,
+          "mean": 0.019079875,
+          "stddev": null,
+          "median": 0.019079875,
+          "min": 0.019079875,
+          "max": 0.019079875
+        }
+      }
+    }
+  ]
+}

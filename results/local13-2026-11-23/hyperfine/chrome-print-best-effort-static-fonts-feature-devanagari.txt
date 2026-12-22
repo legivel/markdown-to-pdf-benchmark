@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-static-fonts-feature-devanagari (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    578.2 ms  ±     5.5 ms     568.5 ms  …   593.0 ms
+  Memory       226.4 MiB ±     0.5 MiB    226.0 MiB …   227.4 MiB
+ 

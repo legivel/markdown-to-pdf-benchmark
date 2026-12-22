@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-common-nofootnotes (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    590.7 ms  ±     7.2 ms     576.1 ms  …   599.1 ms
+  Memory       266.7 MiB ±     0.9 MiB    263.8 MiB …   267.8 MiB
+ 

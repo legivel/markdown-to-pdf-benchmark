@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-feature-longtable (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    595.7 ms  ±     3.6 ms     586.4 ms  …   601.7 ms
+  Memory       268.5 MiB ±     0.8 MiB    266.1 MiB …   270.7 MiB
+ 

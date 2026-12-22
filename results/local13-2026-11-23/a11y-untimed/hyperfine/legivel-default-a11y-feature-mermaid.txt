@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-a11y-feature-mermaid (1 run)
+               Value
+  Wall Time     23.3 ms
+  Memory         2.9 MiB
+ 

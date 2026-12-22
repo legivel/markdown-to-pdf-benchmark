@@ -1,0 +1,5 @@
+Benchmark 1: legivel-untagged-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     12.6 ms  ±     0.8 ms      10.8 ms  …    13.9 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.8 MiB …     2.9 MiB
+ 

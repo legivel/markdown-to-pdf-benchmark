@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-a11y-feature-cjk (1 run)
+               Value
+  Wall Time    609.3 ms
+  Memory       404.2 MiB
+ 

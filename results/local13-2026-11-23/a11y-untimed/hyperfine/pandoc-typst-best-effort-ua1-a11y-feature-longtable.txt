@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-ua1-a11y-feature-longtable (1 run)
+               Value
+  Wall Time    313.2 ms
+  Memory       118.0 MiB
+ 

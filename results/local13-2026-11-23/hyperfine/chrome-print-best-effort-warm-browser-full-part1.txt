@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-warm-browser-full-part1 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    526.8 ms  ±     2.5 ms     523.7 ms  …   535.6 ms
+  Memory         3.0 MiB ±     0.0 MiB      3.0 MiB …     3.0 MiB
+ 

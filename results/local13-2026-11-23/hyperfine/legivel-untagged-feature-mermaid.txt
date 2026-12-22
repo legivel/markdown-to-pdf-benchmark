@@ -1,0 +1,5 @@
+Benchmark 1: legivel-untagged-feature-mermaid (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     14.8 ms  ±     0.4 ms      13.8 ms  …    15.5 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.9 MiB …     2.9 MiB
+ 

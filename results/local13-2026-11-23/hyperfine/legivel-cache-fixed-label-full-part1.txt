@@ -1,0 +1,5 @@
+Benchmark 1: legivel-cache-fixed-label-full-part1 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     28.4 ms  ±     0.4 ms      27.1 ms  …    29.1 ms
+  Memory         3.0 MiB ±     0.0 MiB      2.9 MiB …     3.0 MiB
+ 

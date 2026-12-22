@@ -1,0 +1,28 @@
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+WARNING: Ignored `user-select: none` at 48:32, unknown property.
+Benchmark 1: pandoc-weasyprint-default-full-part2 (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.264 s   ±   0.003 s      1.261 s   …   1.269 s
+  Memory       258.9 MiB ±     0.2 MiB    258.5 MiB …   259.2 MiB
+ 

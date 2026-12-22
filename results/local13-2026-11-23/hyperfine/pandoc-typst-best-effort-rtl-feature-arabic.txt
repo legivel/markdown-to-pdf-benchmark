@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-rtl-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    202.3 ms  ±     5.2 ms     193.7 ms  …   212.1 ms
+  Memory       109.8 MiB ±     0.0 MiB    109.8 MiB …   109.9 MiB
+ 

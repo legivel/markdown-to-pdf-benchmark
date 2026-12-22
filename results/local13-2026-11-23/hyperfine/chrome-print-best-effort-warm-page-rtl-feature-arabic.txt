@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-warm-page-rtl-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     37.1 ms  ±     0.4 ms      36.4 ms  …    37.6 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.9 MiB …     2.9 MiB
+ 

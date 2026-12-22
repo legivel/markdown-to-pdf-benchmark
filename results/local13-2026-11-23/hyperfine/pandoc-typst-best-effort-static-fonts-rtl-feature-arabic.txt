@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-best-effort-static-fonts-rtl-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    165.4 ms  ±     3.8 ms     158.4 ms  …   174.6 ms
+  Memory       109.8 MiB ±     0.0 MiB    109.8 MiB …   109.9 MiB
+ 

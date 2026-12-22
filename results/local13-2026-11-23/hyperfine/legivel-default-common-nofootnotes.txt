@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-common-nofootnotes (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     41.2 ms  ±     0.4 ms      40.0 ms  …    41.7 ms
+  Memory         3.1 MiB ±     0.0 MiB      3.1 MiB …     3.1 MiB
+ 

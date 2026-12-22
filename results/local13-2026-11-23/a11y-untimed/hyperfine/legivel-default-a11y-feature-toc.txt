@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-a11y-feature-toc (1 run)
+               Value
+  Wall Time     23.4 ms
+  Memory         2.9 MiB
+ 

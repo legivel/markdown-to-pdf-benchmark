@@ -1,0 +1,5 @@
+Benchmark 1: pandoc-typst-default-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    132.8 ms  ±     2.4 ms     127.2 ms  …   137.9 ms
+  Memory       108.6 MiB ±     0.0 MiB    108.6 MiB …   108.7 MiB
+ 

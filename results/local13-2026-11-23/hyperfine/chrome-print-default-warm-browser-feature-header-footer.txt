@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-default-warm-browser-feature-header-footer (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     72.3 ms  ±     0.9 ms      70.8 ms  …    74.1 ms
+  Memory         2.9 MiB ±     0.0 MiB      2.9 MiB …     2.9 MiB
+ 

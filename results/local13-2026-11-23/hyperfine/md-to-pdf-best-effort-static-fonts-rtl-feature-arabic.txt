@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-static-fonts-rtl-feature-arabic (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    1.602 s   ±   0.010 s      1.583 s   …   1.620 s
+  Memory       307.5 MiB ±     5.6 MiB    297.6 MiB …   313.1 MiB
+ 

@@ -1,0 +1,5 @@
+Benchmark 1: md-to-pdf-best-effort-a11y-feature-longtable (1 run)
+               Value
+  Wall Time    1.607 s
+  Memory       297.9 MiB
+ 

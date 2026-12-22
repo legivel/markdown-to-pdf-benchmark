@@ -1,0 +1,5 @@
+Benchmark 1: legivel-default-feature-longtable (20 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     22.7 ms  ±     0.4 ms      22.1 ms  …    23.4 ms
+  Memory         3.0 MiB ±     0.0 MiB      2.9 MiB …     3.0 MiB
+ 

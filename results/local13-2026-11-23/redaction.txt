@@ -1,0 +1,5 @@
+297 files; 144 patched; 260 strings; 116 titles replaced; 297 of 297 byte-for-byte the original size
+0 hits
+249 rows
+no differences
+3678 pages compared; 0 differ

@@ -1,0 +1,5 @@
+Benchmark 1: chrome-print-best-effort-a11y-feature-devanagari (1 run)
+               Value
+  Wall Time    571.2 ms
+  Memory       238.5 MiB
+ 

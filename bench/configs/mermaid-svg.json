@@ -1,0 +1,7 @@
+{
+  "htmlLabels": false,
+  "flowchart": { "htmlLabels": false },
+  "fontFamily": "Noto Sans",
+  "themeVariables": { "fontFamily": "Noto Sans" },
+  "themeCSS": "* { font-family: 'Noto Sans' !important; }"
+}
